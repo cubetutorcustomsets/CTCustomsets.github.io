@@ -1,0 +1,4133 @@
+﻿[CustomCards]
+	[
+		{
+			"name": "Folly of the Soul Sanctum",
+			"rarity": "common",
+			"mana_cost": "{3}",
+			"type": "Creature — Insect Horror",
+			"collector_number": "1",
+			"image_uris": {
+				"en": "https://CTCustomsets.github.io/sets/HOK-files/img/1_Folly of the Soul Sanctum.png"
+			}
+		},
+		{
+			"name": "Wish: Silver Bells",
+			"rarity": "uncommon",
+			"mana_cost": "{2}",
+			"type": "Enchantment",
+			"collector_number": "2",
+			"image_uris": {
+				"en": "https://CTCustomsets.github.io/sets/HOK-files/img/2_Wish: Silver Bells.png"
+			}
+		},
+		{
+			"name": "Fleamaster Mooshka",
+			"rarity": "uncommon",
+			"mana_cost": "{1}{W}",
+			"type": "Legendary Creature — Insect",
+			"collector_number": "8",
+			"image_uris": {
+				"en": "https://CTCustomsets.github.io/sets/HOK-files/img/8_Fleamaster Mooshka.png"
+			}
+		},
+		{
+			"name": "Grey Prince Zote",
+			"rarity": "uncommon",
+			"mana_cost": "{4}{W}",
+			"type": "Legendary Enchantment Creature — Hero",
+			"collector_number": "10",
+			"image_uris": {
+				"en": "https://CTCustomsets.github.io/sets/HOK-files/img/10_Grey Prince Zote.png"
+			}
+		},
+		{
+			"name": "Haunted Threads",
+			"rarity": "rare",
+			"mana_cost": "{2}{W}{W}",
+			"type": "Sorcery",
+			"collector_number": "11",
+			"image_uris": {
+				"en": "https://CTCustomsets.github.io/sets/HOK-files/img/11_Haunted Threads.png"
+			}
+		},
+		{
+			"name": "Honorable Markoth",
+			"rarity": "uncommon",
+			"mana_cost": "{1}{W}{W}",
+			"type": "Legendary Enchantment Creature — Spirit Warrior",
+			"collector_number": "13",
+			"image_uris": {
+				"en": "https://CTCustomsets.github.io/sets/HOK-files/img/13_Honorable Markoth.png"
+			}
+		},
+		{
+			"name": "Huge Flea",
+			"rarity": "uncommon",
+			"mana_cost": "{3}{W}",
+			"type": "Creature — Insect",
+			"collector_number": "14",
+			"image_uris": {
+				"en": "https://CTCustomsets.github.io/sets/HOK-files/img/14_Huge Flea.png"
+			}
+		},
+		{
+			"name": "Kingsoul",
+			"rarity": "rare",
+			"mana_cost": "{1}{W}{W}",
+			"type": "Legendary Enchantment — Charm",
+			"collector_number": "15",
+			"image_uris": {
+				"en": "https://CTCustomsets.github.io/sets/HOK-files/img/15_Kingsoul.png"
+			}
+		},
+		{
+			"name": "The Mists of Pharloom",
+			"rarity": "common",
+			"mana_cost": "{W}",
+			"type": "Enchantment",
+			"collector_number": "16",
+			"image_uris": {
+				"en": "https://CTCustomsets.github.io/sets/HOK-files/img/16_The Mists of Pharloom.png"
+			}
+		},
+		{
+			"name": "Pinstress",
+			"rarity": "uncommon",
+			"mana_cost": "{1}{W}{W}",
+			"type": "Legendary Creature — Insect Warrior",
+			"collector_number": "21",
+			"image_uris": {
+				"en": "https://CTCustomsets.github.io/sets/HOK-files/img/21_Pinstress.png"
+			}
+		},
+		{
+			"name": "The Radiance",
+			"rarity": "rare",
+			"mana_cost": "{5}{W}{W}",
+			"type": "Legendary Enchantment Creature — God",
+			"collector_number": "22",
+			"image_uris": {
+				"en": "https://CTCustomsets.github.io/sets/HOK-files/img/22_The Radiance.png"
+			}
+		},
+		{
+			"name": "Second Sentinel",
+			"rarity": "rare",
+			"mana_cost": "{3}{W}",
+			"type": "Legendary Artifact Creature — Insect Soldier",
+			"collector_number": "25",
+			"image_uris": {
+				"en": "https://CTCustomsets.github.io/sets/HOK-files/img/25_Second Sentinel.png"
+			}
+		},
+		{
+			"name": "Shrine Guardian Seth",
+			"rarity": "rare",
+			"mana_cost": "{2}{W}",
+			"type": "Legendary Creature — Insect Warrior",
+			"collector_number": "26",
+			"image_uris": {
+				"en": "https://CTCustomsets.github.io/sets/HOK-files/img/26_Shrine Guardian Seth.png"
+			}
+		},
+		{
+			"name": "Skull Scuttler",
+			"rarity": "common",
+			"mana_cost": "{1}{W}",
+			"type": "Creature — Insect",
+			"collector_number": "27",
+			"image_uris": {
+				"en": "https://CTCustomsets.github.io/sets/HOK-files/img/27_Skull Scuttler.png"
+			}
+		},
+		{
+			"name": "Surgeon of the White Ward",
+			"rarity": "uncommon",
+			"mana_cost": "{3}{W}",
+			"type": "Enchantment Creature — Insect Doctor",
+			"collector_number": "28",
+			"image_uris": {
+				"en": "https://CTCustomsets.github.io/sets/HOK-files/img/28_Surgeon of the White Ward.png"
+			}
+		},
+		{
+			"name": "Sylphsong",
+			"rarity": "uncommon",
+			"mana_cost": "{2}{W}",
+			"type": "Enchantment — Aura Charm",
+			"collector_number": "29",
+			"image_uris": {
+				"en": "https://CTCustomsets.github.io/sets/HOK-files/img/29_Sylphsong.png"
+			}
+		},
+		{
+			"name": "The Trials of Godhome",
+			"rarity": "mythic",
+			"mana_cost": "{5}{W}{W}{W}",
+			"type": "Sorcery",
+			"collector_number": "32",
+			"image_uris": {
+				"en": "https://CTCustomsets.github.io/sets/HOK-files/img/32_The Trials of Godhome.png"
+			}
+		},
+		{
+			"name": "Unravel the Seal",
+			"rarity": "common",
+			"mana_cost": "{1}{W}",
+			"type": "Instant",
+			"collector_number": "33",
+			"image_uris": {
+				"en": "https://CTCustomsets.github.io/sets/HOK-files/img/33_Unravel the Seal.png"
+			}
+		},
+		{
+			"name": "The White Lady",
+			"rarity": "rare",
+			"mana_cost": "{1}{W}",
+			"type": "Legendary Enchantment Creature — Plant God",
+			"collector_number": "35",
+			"image_uris": {
+				"en": "https://CTCustomsets.github.io/sets/HOK-files/img/35_The White Lady.png"
+			}
+		},
+		{
+			"name": "Wish: The Lost Fleas",
+			"rarity": "common",
+			"mana_cost": "{W}",
+			"type": "Enchantment",
+			"collector_number": "36",
+			"image_uris": {
+				"en": "https://CTCustomsets.github.io/sets/HOK-files/img/36_Wish: The Lost Fleas.png"
+			}
+		},
+		{
+			"name": "Zote the Mighty",
+			"rarity": "uncommon",
+			"mana_cost": "{0}",
+			"type": "Legendary Creature — Insect Hero",
+			"collector_number": "38",
+			"image_uris": {
+				"en": "https://CTCustomsets.github.io/sets/HOK-files/img/38_Zote the Mighty.png"
+			}
+		},
+		{
+			"name": "All-Knowing Gorb",
+			"rarity": "uncommon",
+			"mana_cost": "{1}{U}{U}",
+			"type": "Legendary Enchantment Creature — Spirit Warrior",
+			"collector_number": "39",
+			"image_uris": {
+				"en": "https://CTCustomsets.github.io/sets/HOK-files/img/39_All-Knowing Gorb.png"
+			}
+		},
+		{
+			"name": "Become a Dreamer",
+			"rarity": "common",
+			"mana_cost": "{U}",
+			"type": "Enchantment — Aura",
+			"collector_number": "41",
+			"image_uris": {
+				"en": "https://CTCustomsets.github.io/sets/HOK-files/img/41_Become a Dreamer.png"
+			}
+		},
+		{
+			"name": "Bisected Flukemon",
+			"rarity": "common",
+			"mana_cost": "{1}{U}",
+			"type": "Creature — Leech",
+			"collector_number": "42",
+			"image_uris": {
+				"en": "https://CTCustomsets.github.io/sets/HOK-files/img/42_Bisected Flukemon.png"
+			}
+		},
+		{
+			"name": "Lifeblood Cocoon",
+			"rarity": "common",
+			"mana_cost": "{1}{U}",
+			"type": "Creature — Insect",
+			"collector_number": "54",
+			"image_uris": {
+				"en": "https://CTCustomsets.github.io/sets/HOK-files/img/54_Lifeblood Cocoon.png"
+			}
+		},
+		{
+			"name": "Passing of the Age",
+			"rarity": "rare",
+			"mana_cost": "{2}{U}{U}",
+			"type": "Sorcery",
+			"collector_number": "56",
+			"image_uris": {
+				"en": "https://CTCustomsets.github.io/sets/HOK-files/img/56_Passing of the Age.png"
+			}
+		},
+		{
+			"name": "Soul Warrior",
+			"rarity": "uncommon",
+			"mana_cost": "{3}{U}",
+			"type": "Creature — Insect Warrior",
+			"collector_number": "64",
+			"image_uris": {
+				"en": "https://CTCustomsets.github.io/sets/HOK-files/img/64_Soul Warrior.png"
+			}
+		},
+		{
+			"name": "Spell Twister",
+			"rarity": "uncommon",
+			"mana_cost": "{1}{U}",
+			"type": "Artifact — Charm",
+			"collector_number": "65",
+			"image_uris": {
+				"en": "https://CTCustomsets.github.io/sets/HOK-files/img/65_Spell Twister.png"
+			}
+		},
+		{
+			"name": "Arcane Egg",
+			"rarity": "uncommon",
+			"mana_cost": "{0}",
+			"type": "Artifact — Clue",
+			"collector_number": "269",
+			"image_uris": {
+				"en": "https://CTCustomsets.github.io/sets/HOK-files/img/269_Arcane Egg.png"
+			}
+		},
+		{
+			"name": "Aspid Hunter",
+			"rarity": "common",
+			"mana_cost": "{2}{B}",
+			"type": "Creature — Insect",
+			"collector_number": "75",
+			"image_uris": {
+				"en": "https://CTCustomsets.github.io/sets/HOK-files/img/75_Aspid Hunter.png"
+			}
+		},
+		{
+			"name": "Aspid Mother",
+			"rarity": "common",
+			"mana_cost": "{3}{B}",
+			"type": "Creature — Insect",
+			"collector_number": "76",
+			"image_uris": {
+				"en": "https://CTCustomsets.github.io/sets/HOK-files/img/76_Aspid Mother.png"
+			}
+		},
+		{
+			"name": "Back to the Bench",
+			"rarity": "common",
+			"mana_cost": "{B}",
+			"type": "Instant",
+			"collector_number": "77",
+			"image_uris": {
+				"en": "https://CTCustomsets.github.io/sets/HOK-files/img/77_Back to the Bench.png"
+			}
+		},
+		{
+			"name": "The Collector",
+			"rarity": "rare",
+			"mana_cost": "{B}{B}{B}",
+			"type": "Legendary Creature — Shade Horror",
+			"collector_number": "78",
+			"image_uris": {
+				"en": "https://CTCustomsets.github.io/sets/HOK-files/img/78_The Collector.png"
+			}
+		},
+		{
+			"name": "Crawfather, Judge of Greymoor",
+			"rarity": "uncommon",
+			"mana_cost": "{4}{B}",
+			"type": "Legendary Creature — Insect Advisor",
+			"collector_number": "79",
+			"image_uris": {
+				"en": "https://CTCustomsets.github.io/sets/HOK-files/img/79_Crawfather, Judge of Greymoor.png"
+			}
+		},
+		{
+			"name": "Dream No More",
+			"rarity": "uncommon",
+			"mana_cost": "{3}{B}",
+			"type": "Instant",
+			"collector_number": "80",
+			"image_uris": {
+				"en": "https://CTCustomsets.github.io/sets/HOK-files/img/80_Dream No More.png"
+			}
+		},
+		{
+			"name": "The First Sinner",
+			"rarity": "rare",
+			"mana_cost": "{2}{B}{B}",
+			"type": "Legendary Enchantment Creature — Spider",
+			"collector_number": "81",
+			"image_uris": {
+				"en": "https://CTCustomsets.github.io/sets/HOK-files/img/81_The First Sinner.png"
+			}
+		},
+		{
+			"name": "Focus the Void",
+			"rarity": "rare",
+			"mana_cost": "{3}{B}{B}",
+			"type": "Sorcery",
+			"collector_number": "82",
+			"image_uris": {
+				"en": "https://CTCustomsets.github.io/sets/HOK-files/img/82_Focus the Void.png"
+			}
+		},
+		{
+			"name": "Gromling",
+			"rarity": "common",
+			"mana_cost": "{1}{B}",
+			"type": "Creature — Worm",
+			"collector_number": "85",
+			"image_uris": {
+				"en": "https://CTCustomsets.github.io/sets/HOK-files/img/85_Gromling.png"
+			}
+		},
+		{
+			"name": "Guilt-Ridden No Eyes",
+			"rarity": "uncommon",
+			"mana_cost": "{3}{B}",
+			"type": "Legendary Enchantment Creature — Spirit Warrior",
+			"collector_number": "86",
+			"image_uris": {
+				"en": "https://CTCustomsets.github.io/sets/HOK-files/img/86_Guilt-Ridden No Eyes.png"
+			}
+		},
+		{
+			"name": "The Pale King",
+			"rarity": "rare",
+			"mana_cost": "{1}{B}",
+			"type": "Legendary Creature — Insect God",
+			"collector_number": "92",
+			"image_uris": {
+				"en": "https://CTCustomsets.github.io/sets/HOK-files/img/92_The Pale King.png"
+			}
+		},
+		{
+			"name": "Pharlid",
+			"rarity": "common",
+			"mana_cost": "{G}",
+			"type": "Creature — Spider",
+			"collector_number": "173",
+			"image_uris": {
+				"en": "https://CTCustomsets.github.io/sets/HOK-files/img/173_Pharlid.png"
+			}
+		},
+		{
+			"name": "Shaman Stone",
+			"rarity": "common",
+			"mana_cost": "{1}{B}",
+			"type": "Artifact — Charm",
+			"collector_number": "96",
+			"image_uris": {
+				"en": "https://CTCustomsets.github.io/sets/HOK-files/img/96_Shaman Stone.png"
+			}
+		},
+		{
+			"name": "Snitchfly",
+			"rarity": "common",
+			"mana_cost": "{1}{B}",
+			"type": "Creature — Insect Rogue",
+			"collector_number": "99",
+			"image_uris": {
+				"en": "https://CTCustomsets.github.io/sets/HOK-files/img/99_Snitchfly.png"
+			}
+		},
+		{
+			"name": "Traverse the Path",
+			"rarity": "rare",
+			"mana_cost": "{1}{B}",
+			"type": "Sorcery",
+			"collector_number": "101",
+			"image_uris": {
+				"en": "https://CTCustomsets.github.io/sets/HOK-files/img/101_Traverse the Path.png"
+			}
+		},
+		{
+			"name": "Void Tendrils",
+			"rarity": "common",
+			"mana_cost": "{3}{B}",
+			"type": "Creature — Horror",
+			"collector_number": "106",
+			"image_uris": {
+				"en": "https://CTCustomsets.github.io/sets/HOK-files/img/106_Void Tendrils.png"
+			}
+		},
+		{
+			"name": "Void Heart",
+			"rarity": "mythic",
+			"mana_cost": "{1}{B}{B}{B}",
+			"type": "Legendary Enchantment — Charm",
+			"collector_number": "104",
+			"image_uris": {
+				"en": "https://CTCustomsets.github.io/sets/HOK-files/img/104_Void Heart.png"
+			}
+		},
+		{
+			"name": "Wandering Husk",
+			"rarity": "common",
+			"mana_cost": "{B}",
+			"type": "Creature — Zombie Insect",
+			"collector_number": "108",
+			"image_uris": {
+				"en": "https://CTCustomsets.github.io/sets/HOK-files/img/108_Wandering Husk.png"
+			}
+		},
+		{
+			"name": "Wish: Rite of Rebirth",
+			"rarity": "common",
+			"mana_cost": "{B}",
+			"type": "Enchantment",
+			"collector_number": "110",
+			"image_uris": {
+				"en": "https://CTCustomsets.github.io/sets/HOK-files/img/110_Wish: Rite of Rebirth.png"
+			}
+		},
+		{
+			"name": "Belfly",
+			"rarity": "common",
+			"mana_cost": "{1}{R}",
+			"type": "Creature — Insect",
+			"collector_number": "111",
+			"image_uris": {
+				"en": "https://CTCustomsets.github.io/sets/HOK-files/img/111_Belfly.png"
+			}
+		},
+		{
+			"name": "Brooding Mawlek",
+			"rarity": "rare",
+			"mana_cost": "{2}{R}{R}",
+			"type": "Creature — Insect",
+			"collector_number": "113",
+			"image_uris": {
+				"en": "https://CTCustomsets.github.io/sets/HOK-files/img/113_Brooding Mawlek.png"
+			}
+		},
+		{
+			"name": "Charged Lumafly",
+			"rarity": "common",
+			"mana_cost": "{R}",
+			"type": "Creature — Elemental Insect",
+			"collector_number": "115",
+			"image_uris": {
+				"en": "https://CTCustomsets.github.io/sets/HOK-files/img/115_Charged Lumafly.png"
+			}
+		},
+		{
+			"name": "Crystallised Husk",
+			"rarity": "uncommon",
+			"mana_cost": "{3}{R}",
+			"type": "Creature — Elemental Zombie Insect",
+			"collector_number": "118",
+			"image_uris": {
+				"en": "https://CTCustomsets.github.io/sets/HOK-files/img/118_Crystallised Husk.png"
+			}
+		},
+		{
+			"name": "Father of the Flame",
+			"rarity": "rare",
+			"mana_cost": "{R}{R}{R}",
+			"type": "Legendary Artifact",
+			"collector_number": "120",
+			"image_uris": {
+				"en": "https://CTCustomsets.github.io/sets/HOK-files/img/120_Father of the Flame.png"
+			}
+		},
+		{
+			"name": "Flea Brew",
+			"rarity": "common",
+			"mana_cost": "{1}{R}",
+			"type": "Artifact — Food",
+			"collector_number": "121",
+			"image_uris": {
+				"en": "https://CTCustomsets.github.io/sets/HOK-files/img/121_Flea Brew.png"
+			}
+		},
+		{
+			"name": "Forge Daughter",
+			"rarity": "uncommon",
+			"mana_cost": "{2}{R}{R}",
+			"type": "Legendary Creature — Insect Artificer",
+			"collector_number": "123",
+			"image_uris": {
+				"en": "https://CTCustomsets.github.io/sets/HOK-files/img/123_Forge Daughter.png"
+			}
+		},
+		{
+			"name": "Fragile Greed",
+			"rarity": "common",
+			"mana_cost": "{R}",
+			"type": "Enchantment — Aura Charm",
+			"collector_number": "124",
+			"image_uris": {
+				"en": "https://CTCustomsets.github.io/sets/HOK-files/img/124_Fragile Greed.png"
+			}
+		},
+		{
+			"name": "Galvanizing Voltvyrm",
+			"rarity": "uncommon",
+			"mana_cost": "{4}{R}",
+			"type": "Creature — Worm",
+			"collector_number": "125",
+			"image_uris": {
+				"en": "https://CTCustomsets.github.io/sets/HOK-files/img/125_Galvanizing Voltvyrm.png"
+			}
+		},
+		{
+			"name": "Gurr the Outcast",
+			"rarity": "rare",
+			"mana_cost": "{3}{R}{R}",
+			"type": "Legendary Creature — Insect Warrior",
+			"collector_number": "128",
+			"image_uris": {
+				"en": "https://CTCustomsets.github.io/sets/HOK-files/img/128_Gurr the Outcast.png"
+			}
+		},
+		{
+			"name": "Lantern-Born Wisp",
+			"rarity": "uncommon",
+			"mana_cost": "{R}",
+			"type": "Creature — Elemental",
+			"collector_number": "129",
+			"image_uris": {
+				"en": "https://CTCustomsets.github.io/sets/HOK-files/img/129_Lantern-Born Wisp.png"
+			}
+		},
+		{
+			"name": "The Last Stag",
+			"rarity": "rare",
+			"mana_cost": "{3}{R}",
+			"type": "Legendary Creature — Insect",
+			"collector_number": "130",
+			"image_uris": {
+				"en": "https://CTCustomsets.github.io/sets/HOK-files/img/130_The Last Stag.png"
+			}
+		},
+		{
+			"name": "Menderbug",
+			"rarity": "uncommon",
+			"mana_cost": "{1}{R}",
+			"type": "Creature — Insect Artificer",
+			"collector_number": "131",
+			"image_uris": {
+				"en": "https://CTCustomsets.github.io/sets/HOK-files/img/131_Menderbug.png"
+			}
+		},
+		{
+			"name": "Sly, Dirtmouth Shopkeep",
+			"rarity": "rare",
+			"mana_cost": "{R}",
+			"type": "Legendary Creature — Insect Citizen",
+			"collector_number": "139",
+			"image_uris": {
+				"en": "https://CTCustomsets.github.io/sets/HOK-files/img/139_Sly, Dirtmouth Shopkeep.png"
+			}
+		},
+		{
+			"name": "Swift Step",
+			"rarity": "common",
+			"mana_cost": "{R}",
+			"type": "Sorcery",
+			"collector_number": "141",
+			"image_uris": {
+				"en": "https://CTCustomsets.github.io/sets/HOK-files/img/141_Swift Step.png"
+			}
+		},
+		{
+			"name": "Tarmite",
+			"rarity": "uncommon",
+			"mana_cost": "{2}{R}",
+			"type": "Creature — Insect",
+			"collector_number": "142",
+			"image_uris": {
+				"en": "https://CTCustomsets.github.io/sets/HOK-files/img/142_Tarmite.png"
+			}
+		},
+		{
+			"name": "Treacherous Xero",
+			"rarity": "uncommon",
+			"mana_cost": "{2}{R}",
+			"type": "Legendary Enchantment Creature — Spirit Warrior",
+			"collector_number": "144",
+			"image_uris": {
+				"en": "https://CTCustomsets.github.io/sets/HOK-files/img/144_Treacherous Xero.png"
+			}
+		},
+		{
+			"name": "Trobbio, Master of the Stage",
+			"rarity": "rare",
+			"mana_cost": "{1}{R}",
+			"type": "Legendary Creature — Insect Bard",
+			"collector_number": "145",
+			"image_uris": {
+				"en": "https://CTCustomsets.github.io/sets/HOK-files/img/145_Trobbio, Master of the Stage.png"
+			}
+		},
+		{
+			"name": "Wish: The Terrible Tyrant",
+			"rarity": "common",
+			"mana_cost": "{R}",
+			"type": "Enchantment",
+			"collector_number": "146",
+			"image_uris": {
+				"en": "https://CTCustomsets.github.io/sets/HOK-files/img/146_Wish: The Terrible Tyrant.png"
+			}
+		},
+		{
+			"name": "Barnak",
+			"rarity": "common",
+			"mana_cost": "{1}{G}",
+			"type": "Creature — Plant Beast",
+			"collector_number": "147",
+			"image_uris": {
+				"en": "https://CTCustomsets.github.io/sets/HOK-files/img/147_Barnak.png"
+			}
+		},
+		{
+			"name": "Bitter Evolution",
+			"rarity": "rare",
+			"mana_cost": "{2}{G}{G}",
+			"type": "Sorcery",
+			"collector_number": "148",
+			"image_uris": {
+				"en": "https://CTCustomsets.github.io/sets/HOK-files/img/148_Bitter Evolution.png"
+			}
+		},
+		{
+			"name": "Clawline",
+			"rarity": "uncommon",
+			"mana_cost": "{2}{G}",
+			"type": "Instant",
+			"collector_number": "150",
+			"image_uris": {
+				"en": "https://CTCustomsets.github.io/sets/HOK-files/img/150_Clawline.png"
+			}
+		},
+		{
+			"name": "Cornifer, Intrepid Mapmaker",
+			"rarity": "rare",
+			"mana_cost": "{1}{G}",
+			"type": "Legendary Creature — Insect Scout",
+			"collector_number": "152",
+			"image_uris": {
+				"en": "https://CTCustomsets.github.io/sets/HOK-files/img/152_Cornifer, Intrepid Mapmaker.png"
+			}
+		},
+		{
+			"name": "Durandoo",
+			"rarity": "common",
+			"mana_cost": "{2}{G}",
+			"type": "Creature — Insect",
+			"collector_number": "154",
+			"image_uris": {
+				"en": "https://CTCustomsets.github.io/sets/HOK-files/img/154_Durandoo.png"
+			}
+		},
+		{
+			"name": "Elder Baldur",
+			"rarity": "uncommon",
+			"mana_cost": "{3}{G}{G}",
+			"type": "Creature — Insect",
+			"collector_number": "155",
+			"image_uris": {
+				"en": "https://CTCustomsets.github.io/sets/HOK-files/img/155_Elder Baldur.png"
+			}
+		},
+		{
+			"name": "Flukemon",
+			"rarity": "uncommon",
+			"mana_cost": "{3}{G/U}",
+			"type": "Creature — Leech",
+			"collector_number": "246",
+			"image_uris": {
+				"en": "https://CTCustomsets.github.io/sets/HOK-files/img/246_Flukemon.png"
+			}
+		},
+		{
+			"name": "Goam",
+			"rarity": "common",
+			"mana_cost": "{3}{G}{G}",
+			"type": "Creature — Worm Beast",
+			"collector_number": "158",
+			"image_uris": {
+				"en": "https://CTCustomsets.github.io/sets/HOK-files/img/158_Goam.png"
+			}
+		},
+		{
+			"name": "The Green Prince",
+			"rarity": "rare",
+			"mana_cost": "{4}{G}",
+			"type": "Legendary Creature — Insect Noble",
+			"collector_number": "159",
+			"image_uris": {
+				"en": "https://CTCustomsets.github.io/sets/HOK-files/img/159_The Green Prince.png"
+			}
+		},
+		{
+			"name": "Indomitable Galien",
+			"rarity": "uncommon",
+			"mana_cost": "{3}{G}{G}",
+			"type": "Legendary Enchantment Creature — Spirit Warrior",
+			"collector_number": "162",
+			"image_uris": {
+				"en": "https://CTCustomsets.github.io/sets/HOK-files/img/162_Indomitable Galien.png"
+			}
+		},
+		{
+			"name": "Lumble the Lucky",
+			"rarity": "uncommon",
+			"mana_cost": "{2}{G}",
+			"type": "Legendary Creature — Insect Citizen",
+			"collector_number": "163",
+			"image_uris": {
+				"en": "https://CTCustomsets.github.io/sets/HOK-files/img/163_Lumble the Lucky.png"
+			}
+		},
+		{
+			"name": "The Mantis Lords",
+			"rarity": "common",
+			"mana_cost": "{1}{G}{G}{G}",
+			"type": "Legendary Token Creature — Insect Lord",
+			"collector_number": "10",
+			"image_uris": {
+				"en": "https://CTCustomsets.github.io/sets/HOK-files/img/10_The Mantis Lords.png"
+			}
+		},
+		{
+			"name": "Moss Charger",
+			"rarity": "common",
+			"mana_cost": "{2}{G}{G}",
+			"type": "Creature — Plant Insect",
+			"collector_number": "167",
+			"image_uris": {
+				"en": "https://CTCustomsets.github.io/sets/HOK-files/img/167_Moss Charger.png"
+			}
+		},
+		{
+			"name": "Moss Knight",
+			"rarity": "uncommon",
+			"mana_cost": "{2}{G}",
+			"type": "Creature — Plant Insect Knight",
+			"collector_number": "169",
+			"image_uris": {
+				"en": "https://CTCustomsets.github.io/sets/HOK-files/img/169_Moss Knight.png"
+			}
+		},
+		{
+			"name": "Needle Strike",
+			"rarity": "common",
+			"mana_cost": "{G}",
+			"type": "Sorcery",
+			"collector_number": "170",
+			"image_uris": {
+				"en": "https://CTCustomsets.github.io/sets/HOK-files/img/170_Needle Strike.png"
+			}
+		},
+		{
+			"name": "Needolin",
+			"rarity": "uncommon",
+			"mana_cost": "{G}",
+			"type": "Enchantment — Aura Charm",
+			"collector_number": "171",
+			"image_uris": {
+				"en": "https://CTCustomsets.github.io/sets/HOK-files/img/171_Needolin.png"
+			}
+		},
+		{
+			"name": "Rhinogrund",
+			"rarity": "uncommon",
+			"mana_cost": "{4}{G}{G}",
+			"type": "Creature — Insect Beast",
+			"collector_number": "174",
+			"image_uris": {
+				"en": "https://CTCustomsets.github.io/sets/HOK-files/img/174_Rhinogrund.png"
+			}
+		},
+		{
+			"name": "Skarr Scout",
+			"rarity": "common",
+			"mana_cost": "{1}{G}",
+			"type": "Creature — Insect Scout",
+			"collector_number": "176",
+			"image_uris": {
+				"en": "https://CTCustomsets.github.io/sets/HOK-files/img/176_Skarr Scout.png"
+			}
+		},
+		{
+			"name": "Skarr Stalker",
+			"rarity": "uncommon",
+			"mana_cost": "{3}{G}",
+			"type": "Creature — Insect Warrior",
+			"collector_number": "177",
+			"image_uris": {
+				"en": "https://CTCustomsets.github.io/sets/HOK-files/img/177_Skarr Stalker.png"
+			}
+		},
+		{
+			"name": "Unn, Dreamer of Green",
+			"rarity": "rare",
+			"mana_cost": "{4}{G}{G}{G}",
+			"type": "Legendary Creature — Slug God",
+			"collector_number": "178",
+			"image_uris": {
+				"en": "https://CTCustomsets.github.io/sets/HOK-files/img/178_Unn, Dreamer of Green.png"
+			}
+		},
+		{
+			"name": "Volatile Mosskin",
+			"rarity": "common",
+			"mana_cost": "{1}{G}",
+			"type": "Creature — Plant Insect",
+			"collector_number": "180",
+			"image_uris": {
+				"en": "https://CTCustomsets.github.io/sets/HOK-files/img/180_Volatile Mosskin.png"
+			}
+		},
+		{
+			"name": "Wish: Berry Picking",
+			"rarity": "common",
+			"mana_cost": "{G}",
+			"type": "Enchantment",
+			"collector_number": "181",
+			"image_uris": {
+				"en": "https://CTCustomsets.github.io/sets/HOK-files/img/181_Wish: Berry Picking.png"
+			}
+		},
+		{
+			"name": "Wish: Hero's Call",
+			"rarity": "mythic",
+			"mana_cost": "{1}{G}",
+			"type": "Legendary Enchantment",
+			"collector_number": "182",
+			"image_uris": {
+				"en": "https://CTCustomsets.github.io/sets/HOK-files/img/182_Wish: Hero's Call.png"
+			}
+		},
+		{
+			"name": "Bell-Eater",
+			"rarity": "rare",
+			"mana_cost": "{5}{B}{R}",
+			"type": "Creature — Insect Beast",
+			"collector_number": "183",
+			"image_uris": {
+				"en": "https://CTCustomsets.github.io/sets/HOK-files/img/183_Bell-Eater.png"
+			}
+		},
+		{
+			"name": "Broken Vessel",
+			"rarity": "uncommon",
+			"mana_cost": "{1}{W}{B}",
+			"type": "Creature — Horror",
+			"collector_number": "184",
+			"image_uris": {
+				"en": "https://CTCustomsets.github.io/sets/HOK-files/img/184_Broken Vessel.png"
+			}
+		},
+		{
+			"name": "Covetous Pilgrim",
+			"rarity": "uncommon",
+			"mana_cost": "{3}{B}{R}",
+			"type": "Creature — Insect",
+			"collector_number": "186",
+			"image_uris": {
+				"en": "https://CTCustomsets.github.io/sets/HOK-files/img/186_Covetous Pilgrim.png"
+			}
+		},
+		{
+			"name": "Crust King Khann",
+			"rarity": "rare",
+			"mana_cost": "{4}{U}{B}",
+			"type": "Legendary Enchantment Creature — Crab Noble",
+			"collector_number": "187",
+			"image_uris": {
+				"en": "https://CTCustomsets.github.io/sets/HOK-files/img/187_Crust King Khann.png"
+			}
+		},
+		{
+			"name": "Flukemarm",
+			"rarity": "rare",
+			"mana_cost": "{3}{G}{U}",
+			"type": "Creature — Leech",
+			"collector_number": "193",
+			"image_uris": {
+				"en": "https://CTCustomsets.github.io/sets/HOK-files/img/193_Flukemarm.png"
+			}
+		},
+		{
+			"name": "Forebrothers Signis & Gron",
+			"rarity": "rare",
+			"mana_cost": "{3}{R}{G}",
+			"type": "Legendary Creature — Insect Artificer",
+			"collector_number": "194",
+			"image_uris": {
+				"en": "https://CTCustomsets.github.io/sets/HOK-files/img/194_Forebrothers Signis & Gron.png"
+			}
+		},
+		{
+			"name": "Fungified Husk",
+			"rarity": "uncommon",
+			"mana_cost": "{B}{G}",
+			"type": "Creature — Zombie Fungus Insect",
+			"collector_number": "195",
+			"image_uris": {
+				"en": "https://CTCustomsets.github.io/sets/HOK-files/img/195_Fungified Husk.png"
+			}
+		},
+		{
+			"name": "Garmond and Zaza",
+			"rarity": "rare",
+			"mana_cost": "{2}{G}{W}",
+			"type": "Legendary Creature — Insect Knight",
+			"collector_number": "196",
+			"image_uris": {
+				"en": "https://CTCustomsets.github.io/sets/HOK-files/img/196_Garmond and Zaza.png"
+			}
+		},
+		{
+			"name": "Godseeker",
+			"rarity": "rare",
+			"mana_cost": "{W}{B}",
+			"type": "Legendary Creature — Insect Cleric",
+			"collector_number": "197",
+			"image_uris": {
+				"en": "https://CTCustomsets.github.io/sets/HOK-files/img/197_Godseeker.png"
+			}
+		},
+		{
+			"name": "Grindle, Sneaky Snitchbug",
+			"rarity": "rare",
+			"mana_cost": "{B/R}{B/R}",
+			"type": "Legendary Creature — Insect Rogue",
+			"collector_number": "248",
+			"image_uris": {
+				"en": "https://CTCustomsets.github.io/sets/HOK-files/img/248_Grindle, Sneaky Snitchbug.png"
+			}
+		},
+		{
+			"name": "Groal the Great",
+			"rarity": "rare",
+			"mana_cost": "{2}{B}{G}{G}",
+			"type": "Legendary Creature — Insect Shaman",
+			"collector_number": "198",
+			"image_uris": {
+				"en": "https://CTCustomsets.github.io/sets/HOK-files/img/198_Groal the Great.png"
+			}
+		},
+		{
+			"name": "The Hollow Knight",
+			"rarity": "mythic",
+			"mana_cost": "{1}{W}{U}{B}",
+			"type": "Legendary Creature — Demigod Knight",
+			"collector_number": "200",
+			"image_uris": {
+				"en": "https://CTCustomsets.github.io/sets/HOK-files/img/200_The Hollow Knight.png"
+			}
+		},
+		{
+			"name": "Hornet the Hunter",
+			"rarity": "mythic",
+			"mana_cost": "{2}{B}{R}{G}",
+			"type": "Legendary Creature — Spider Demigod",
+			"collector_number": "201",
+			"image_uris": {
+				"en": "https://CTCustomsets.github.io/sets/HOK-files/img/201_Hornet the Hunter.png"
+			}
+		},
+		{
+			"name": "Lace, Woven by Silk",
+			"rarity": "rare",
+			"mana_cost": "{1}{B}{G}",
+			"type": "Legendary Enchantment Creature — Demigod",
+			"collector_number": "202",
+			"image_uris": {
+				"en": "https://CTCustomsets.github.io/sets/HOK-files/img/202_Lace, Woven by Silk.png"
+			}
+		},
+		{
+			"name": "The Last Judge",
+			"rarity": "rare",
+			"mana_cost": "{4}{R}{W}",
+			"type": "Legendary Creature — Insect Warrior",
+			"collector_number": "204",
+			"image_uris": {
+				"en": "https://CTCustomsets.github.io/sets/HOK-files/img/204_The Last Judge.png"
+			}
+		},
+		{
+			"name": "The Little Knight",
+			"rarity": "mythic",
+			"mana_cost": "{W}{B}",
+			"type": "Legendary Creature — Demigod Knight",
+			"collector_number": "205",
+			"image_uris": {
+				"en": "https://CTCustomsets.github.io/sets/HOK-files/img/205_The Little Knight.png"
+			}
+		},
+		{
+			"name": "Disgraced Chef Lugoli",
+			"rarity": "uncommon",
+			"mana_cost": "{2}{B}{G}",
+			"type": "Legendary Creature — Insect Druid",
+			"collector_number": "189",
+			"image_uris": {
+				"en": "https://CTCustomsets.github.io/sets/HOK-files/img/189_Disgraced Chef Lugoli.png"
+			}
+		},
+		{
+			"name": "Mantis Warrior",
+			"rarity": "common",
+			"mana_cost": "{3}{G}{G}",
+			"type": "Creature — Insect Warrior",
+			"collector_number": "166",
+			"image_uris": {
+				"en": "https://CTCustomsets.github.io/sets/HOK-files/img/166_Mantis Warrior.png"
+			}
+		},
+		{
+			"name": "Mark of Pride",
+			"rarity": "uncommon",
+			"mana_cost": "{1}{R/W}{R/W}",
+			"type": "Artifact — Equipment Charm",
+			"collector_number": "252",
+			"image_uris": {
+				"en": "https://CTCustomsets.github.io/sets/HOK-files/img/252_Mark of Pride.png"
+			}
+		},
+		{
+			"name": "Mask Maker",
+			"rarity": "rare",
+			"mana_cost": "{X}{G}{U}",
+			"type": "Legendary Creature — Insect Artificer",
+			"collector_number": "207",
+			"image_uris": {
+				"en": "https://CTCustomsets.github.io/sets/HOK-files/img/207_Mask Maker.png"
+			}
+		},
+		{
+			"name": "Mister Mushroom",
+			"rarity": "uncommon",
+			"mana_cost": "{G/W}{G/U}{B/G}{R/G}",
+			"type": "Legendary Creature — Fungus Avatar",
+			"collector_number": "253",
+			"image_uris": {
+				"en": "https://CTCustomsets.github.io/sets/HOK-files/img/253_Mister Mushroom.png"
+			}
+		},
+		{
+			"name": "Deceitful Nosk",
+			"rarity": "rare",
+			"mana_cost": "{1}{U}{B}",
+			"type": "Creature — Insect Shapeshifter",
+			"collector_number": "188",
+			"image_uris": {
+				"en": "https://CTCustomsets.github.io/sets/HOK-files/img/188_Deceitful Nosk.png"
+			}
+		},
+		{
+			"name": "Nuu, Knowledge Eater",
+			"rarity": "rare",
+			"mana_cost": "{U}{R}",
+			"type": "Legendary Creature — Snail Scout",
+			"collector_number": "209",
+			"image_uris": {
+				"en": "https://CTCustomsets.github.io/sets/HOK-files/img/209_Nuu, Knowledge Eater.png"
+			}
+		},
+		{
+			"name": "Nyleth, Heart of the Wood",
+			"rarity": "rare",
+			"mana_cost": "{2}{G}{W}",
+			"type": "Legendary Enchantment Creature — Plant Noble",
+			"collector_number": "210",
+			"image_uris": {
+				"en": "https://CTCustomsets.github.io/sets/HOK-files/img/210_Nyleth, Heart of the Wood.png"
+			}
+		},
+		{
+			"name": "Ogrim, the Dung Defender",
+			"rarity": "rare",
+			"mana_cost": "{R/G}{G}{G/W}",
+			"type": "Legendary Creature — Insect Knight",
+			"collector_number": "255",
+			"image_uris": {
+				"en": "https://CTCustomsets.github.io/sets/HOK-files/img/255_Ogrim, the Dung Defender.png"
+			}
+		},
+		{
+			"name": "Phantom, Discarded by Silk",
+			"rarity": "rare",
+			"mana_cost": "{2}{B}{R}",
+			"type": "Legendary Enchantment Creature — Demigod",
+			"collector_number": "212",
+			"image_uris": {
+				"en": "https://CTCustomsets.github.io/sets/HOK-files/img/212_Phantom, Discarded by Silk.png"
+			}
+		},
+		{
+			"name": "Nailsmith's Skill",
+			"rarity": "uncommon",
+			"mana_cost": "{1}{G}{W}",
+			"type": "Sorcery",
+			"collector_number": "208",
+			"image_uris": {
+				"en": "https://CTCustomsets.github.io/sets/HOK-files/img/208_Nailsmith's Skill.png"
+			}
+		},
+		{
+			"name": "Shakra, Warrior Cartographer",
+			"rarity": "uncommon",
+			"mana_cost": "{1}{R}{G}{W}",
+			"type": "Legendary Creature — Insect Warrior",
+			"collector_number": "218",
+			"image_uris": {
+				"en": "https://CTCustomsets.github.io/sets/HOK-files/img/218_Shakra, Warrior Cartographer.png"
+			}
+		},
+		{
+			"name": "Silk Bind",
+			"rarity": "uncommon",
+			"mana_cost": "{G}{W}",
+			"type": "Instant",
+			"collector_number": "221",
+			"image_uris": {
+				"en": "https://CTCustomsets.github.io/sets/HOK-files/img/221_Silk Bind.png"
+			}
+		},
+		{
+			"name": "Sister Splinter",
+			"rarity": "uncommon",
+			"mana_cost": "{5}{R}{G}",
+			"type": "Legendary Creature — Insect",
+			"collector_number": "222",
+			"image_uris": {
+				"en": "https://CTCustomsets.github.io/sets/HOK-files/img/222_Sister Splinter.png"
+			}
+		},
+		{
+			"name": "Skarrsinger Karmelita",
+			"rarity": "rare",
+			"mana_cost": "{2}{R}{G}",
+			"type": "Legendary Enchantment Creature — Insect Noble",
+			"collector_number": "223",
+			"image_uris": {
+				"en": "https://CTCustomsets.github.io/sets/HOK-files/img/223_Skarrsinger Karmelita.png"
+			}
+		},
+		{
+			"name": "Soul Focus",
+			"rarity": "uncommon",
+			"mana_cost": "{1}{U}{B}",
+			"type": "Sorcery",
+			"collector_number": "225",
+			"image_uris": {
+				"en": "https://CTCustomsets.github.io/sets/HOK-files/img/225_Soul Focus.png"
+			}
+		},
+		{
+			"name": "The Soul Master",
+			"rarity": "rare",
+			"mana_cost": "{3}{U}{B}",
+			"type": "Legendary Creature — Insect Warlock",
+			"collector_number": "226",
+			"image_uris": {
+				"en": "https://CTCustomsets.github.io/sets/HOK-files/img/226_The Soul Master.png"
+			}
+		},
+		{
+			"name": "Steel Soul",
+			"rarity": "mythic",
+			"mana_cost": "{B}{G}",
+			"type": "Enchantment",
+			"collector_number": "229",
+			"image_uris": {
+				"en": "https://CTCustomsets.github.io/sets/HOK-files/img/229_Steel Soul.png"
+			}
+		},
+		{
+			"name": "Troupe Master Grimm",
+			"rarity": "rare",
+			"mana_cost": "{U/B}{B}{B/R}",
+			"type": "Legendary Enchantment Creature — Nightmare",
+			"collector_number": "261",
+			"image_uris": {
+				"en": "https://CTCustomsets.github.io/sets/HOK-files/img/261_Troupe Master Grimm.png"
+			}
+		},
+		{
+			"name": "Uumuu",
+			"rarity": "uncommon",
+			"mana_cost": "{2}{U}{R}",
+			"type": "Creature — Jellyfish",
+			"collector_number": "236",
+			"image_uris": {
+				"en": "https://CTCustomsets.github.io/sets/HOK-files/img/236_Uumuu.png"
+			}
+		},
+		{
+			"name": "Widow, Scourge of Bellhart",
+			"rarity": "uncommon",
+			"mana_cost": "{2}{W}{B}",
+			"type": "Legendary Creature — Spider Cleric",
+			"collector_number": "239",
+			"image_uris": {
+				"en": "https://CTCustomsets.github.io/sets/HOK-files/img/239_Widow, Scourge of Bellhart.png"
+			}
+		},
+		{
+			"name": "Glowing Womb",
+			"rarity": "uncommon",
+			"mana_cost": "{1}{B/G}{B/G}",
+			"type": "Enchantment — Aura Charm",
+			"collector_number": "247",
+			"image_uris": {
+				"en": "https://CTCustomsets.github.io/sets/HOK-files/img/247_Glowing Womb.png"
+			}
+		},
+		{
+			"name": "Grand Mother Silk",
+			"rarity": "rare",
+			"mana_cost": "{6}{B}{B}",
+			"type": "Legendary Enchantment Creature — God",
+			"collector_number": "84",
+			"image_uris": {
+				"en": "https://CTCustomsets.github.io/sets/HOK-files/img/84_Grand Mother Silk.png"
+			}
+		},
+		{
+			"name": "Moorwing",
+			"rarity": "uncommon",
+			"mana_cost": "{4}{R/W}",
+			"type": "Creature — Mite Beast",
+			"collector_number": "254",
+			"image_uris": {
+				"en": "https://CTCustomsets.github.io/sets/HOK-files/img/254_Moorwing.png"
+			}
+		},
+		{
+			"name": "Weaversong",
+			"rarity": "uncommon",
+			"mana_cost": "{W/B}{W/B}",
+			"type": "Enchantment — Aura Charm",
+			"collector_number": "263",
+			"image_uris": {
+				"en": "https://CTCustomsets.github.io/sets/HOK-files/img/263_Weaversong.png"
+			}
+		},
+		{
+			"name": "Wish: Advanced Alchemy",
+			"rarity": "uncommon",
+			"mana_cost": "{2}{W/U}{W/U}",
+			"type": "Enchantment",
+			"collector_number": "264",
+			"image_uris": {
+				"en": "https://CTCustomsets.github.io/sets/HOK-files/img/264_Wish: Advanced Alchemy.png"
+			}
+		},
+		{
+			"name": "Wish: Ecstasy of the End",
+			"rarity": "uncommon",
+			"mana_cost": "{2}{R/G}",
+			"type": "Enchantment",
+			"collector_number": "265",
+			"image_uris": {
+				"en": "https://CTCustomsets.github.io/sets/HOK-files/img/265_Wish: Ecstasy of the End.png"
+			}
+		},
+		{
+			"name": "Wish: Pinmaster's Oil",
+			"rarity": "uncommon",
+			"mana_cost": "{G/W}",
+			"type": "Enchantment",
+			"collector_number": "266",
+			"image_uris": {
+				"en": "https://CTCustomsets.github.io/sets/HOK-files/img/266_Wish: Pinmaster's Oil.png"
+			}
+		},
+		{
+			"name": "Wish: Silk and Soul",
+			"rarity": "uncommon",
+			"mana_cost": "{1}{U/B}",
+			"type": "Enchantment",
+			"collector_number": "267",
+			"image_uris": {
+				"en": "https://CTCustomsets.github.io/sets/HOK-files/img/267_Wish: Silk and Soul.png"
+			}
+		},
+		{
+			"name": "Wish: Volatile Flintbeetles",
+			"rarity": "uncommon",
+			"mana_cost": "{2}{B/R}",
+			"type": "Enchantment",
+			"collector_number": "268",
+			"image_uris": {
+				"en": "https://CTCustomsets.github.io/sets/HOK-files/img/268_Wish: Volatile Flintbeetles.png"
+			}
+		},
+		{
+			"name": "Clawmaiden",
+			"rarity": "common",
+			"mana_cost": "{4}",
+			"type": "Enchantment Artifact Creature — Construct",
+			"collector_number": "271",
+			"image_uris": {
+				"en": "https://CTCustomsets.github.io/sets/HOK-files/img/271_Clawmaiden.png"
+			}
+		},
+		{
+			"name": "Cogwork Choirbug",
+			"rarity": "common",
+			"mana_cost": "{2}",
+			"type": "Artifact Creature — Insect Construct",
+			"collector_number": "272",
+			"image_uris": {
+				"en": "https://CTCustomsets.github.io/sets/HOK-files/img/272_Cogwork Choirbug.png"
+			}
+		},
+		{
+			"name": "Cogwork Dancer",
+			"rarity": "uncommon",
+			"mana_cost": "{3}",
+			"type": "Artifact Creature — Insect Construct",
+			"collector_number": "273",
+			"image_uris": {
+				"en": "https://CTCustomsets.github.io/sets/HOK-files/img/273_Cogwork Dancer.png"
+			}
+		},
+		{
+			"name": "Construct of the Chorus",
+			"rarity": "common",
+			"mana_cost": "{6}",
+			"type": "Artifact Creature — Construct",
+			"collector_number": "274",
+			"image_uris": {
+				"en": "https://CTCustomsets.github.io/sets/HOK-files/img/274_Construct of the Chorus.png"
+			}
+		},
+		{
+			"name": "The Everbloom",
+			"rarity": "mythic",
+			"mana_cost": "{2}",
+			"type": "Legendary Enchantment Artifact",
+			"collector_number": "275",
+			"image_uris": {
+				"en": "https://CTCustomsets.github.io/sets/HOK-files/img/275_The Everbloom.png"
+			}
+		},
+		{
+			"name": "The Hivesteel Needle",
+			"rarity": "uncommon",
+			"mana_cost": "{1}",
+			"type": "Legendary Artifact — Equipment",
+			"collector_number": "276",
+			"image_uris": {
+				"en": "https://CTCustomsets.github.io/sets/HOK-files/img/276_The Hivesteel Needle.png"
+			}
+		},
+		{
+			"name": "King's Idol",
+			"rarity": "common",
+			"mana_cost": "{1}",
+			"type": "Artifact — Treasure",
+			"collector_number": "277",
+			"image_uris": {
+				"en": "https://CTCustomsets.github.io/sets/HOK-files/img/277_King's Idol.png"
+			}
+		},
+		{
+			"name": "Magnetite Dice",
+			"rarity": "common",
+			"mana_cost": "{0}",
+			"type": "Artifact — Charm",
+			"collector_number": "278",
+			"image_uris": {
+				"en": "https://CTCustomsets.github.io/sets/HOK-files/img/278_Magnetite Dice.png"
+			}
+		},
+		{
+			"name": "Threefold Pin",
+			"rarity": "common",
+			"mana_cost": "{2}",
+			"type": "Artifact — Equipment",
+			"collector_number": "284",
+			"image_uris": {
+				"en": "https://CTCustomsets.github.io/sets/HOK-files/img/284_Threefold Pin.png"
+			}
+		},
+		{
+			"name": "Twelfth Architect",
+			"rarity": "rare",
+			"mana_cost": "{4}",
+			"type": "Legendary Artifact Creature — Insect Artificer",
+			"collector_number": "285",
+			"image_uris": {
+				"en": "https://CTCustomsets.github.io/sets/HOK-files/img/285_Twelfth Architect.png"
+			}
+		},
+		{
+			"name": "Wayward Compass",
+			"rarity": "common",
+			"mana_cost": "{1}",
+			"type": "Artifact — Charm",
+			"collector_number": "286",
+			"image_uris": {
+				"en": "https://CTCustomsets.github.io/sets/HOK-files/img/286_Wayward Compass.png"
+			}
+		},
+		{
+			"name": "Rite of the Father",
+			"rarity": "uncommon",
+			"mana_cost": "{1}{R}",
+			"type": "Sorcery",
+			"collector_number": "135",
+			"image_uris": {
+				"en": "https://CTCustomsets.github.io/sets/HOK-files/img/135_Rite of the Father.png"
+			}
+		},
+		{
+			"name": "Burning Bug",
+			"rarity": "uncommon",
+			"mana_cost": "{R}{R}",
+			"type": "Creature — Insect Shaman",
+			"collector_number": "114",
+			"image_uris": {
+				"en": "https://CTCustomsets.github.io/sets/HOK-files/img/114_Burning Bug.png"
+			}
+		},
+		{
+			"name": "Squatcraw",
+			"rarity": "common",
+			"mana_cost": "{3}{U}",
+			"type": "Creature — Insect Rogue",
+			"collector_number": "66",
+			"image_uris": {
+				"en": "https://CTCustomsets.github.io/sets/HOK-files/img/66_Squatcraw.png"
+			}
+		},
+		{
+			"name": "Vengeful Stiltkin",
+			"rarity": "common",
+			"mana_cost": "{3}{B}{B}",
+			"type": "Creature — Insect Druid",
+			"collector_number": "102",
+			"image_uris": {
+				"en": "https://CTCustomsets.github.io/sets/HOK-files/img/102_Vengeful Stiltkin.png"
+			}
+		},
+		{
+			"name": "Phacia",
+			"rarity": "common",
+			"mana_cost": "{W}",
+			"type": "Creature — Plant",
+			"collector_number": "19",
+			"image_uris": {
+				"en": "https://CTCustomsets.github.io/sets/HOK-files/img/19_Phacia.png"
+			}
+		},
+		{
+			"name": "Crustcrawler",
+			"rarity": "uncommon",
+			"mana_cost": "{U}",
+			"type": "Enchantment Creature — Crab",
+			"collector_number": "45",
+			"image_uris": {
+				"en": "https://CTCustomsets.github.io/sets/HOK-files/img/45_Crustcrawler.png"
+			}
+		},
+		{
+			"name": "Steelspine Kai",
+			"rarity": "uncommon",
+			"mana_cost": "{1}{U}",
+			"type": "Enchantment Creature — Insect",
+			"collector_number": "67",
+			"image_uris": {
+				"en": "https://CTCustomsets.github.io/sets/HOK-files/img/67_Steelspine Kai.png"
+			}
+		},
+		{
+			"name": "March of Shell and Claw",
+			"rarity": "uncommon",
+			"mana_cost": "{G}{U}",
+			"type": "Sorcery",
+			"collector_number": "206",
+			"image_uris": {
+				"en": "https://CTCustomsets.github.io/sets/HOK-files/img/206_March of Shell and Claw.png"
+			}
+		},
+		{
+			"name": "Servitor Ignim",
+			"rarity": "common",
+			"mana_cost": "{1}",
+			"type": "Artifact Creature — Construct",
+			"collector_number": "282",
+			"image_uris": {
+				"en": "https://CTCustomsets.github.io/sets/HOK-files/img/282_Servitor Ignim.png"
+			}
+		},
+		{
+			"name": "Servitor Boran",
+			"rarity": "uncommon",
+			"mana_cost": "{4}",
+			"type": "Artifact Creature — Construct",
+			"collector_number": "281",
+			"image_uris": {
+				"en": "https://CTCustomsets.github.io/sets/HOK-files/img/281_Servitor Boran.png"
+			}
+		},
+		{
+			"name": "Plasmidas",
+			"rarity": "uncommon",
+			"mana_cost": "{5}{U}",
+			"type": "Creature — Worm Mutant",
+			"collector_number": "57",
+			"image_uris": {
+				"en": "https://CTCustomsets.github.io/sets/HOK-files/img/57_Plasmidas.png"
+			}
+		},
+		{
+			"name": "Void Mass",
+			"rarity": "uncommon",
+			"mana_cost": "{2}{B}",
+			"type": "Creature — Horror",
+			"collector_number": "105",
+			"image_uris": {
+				"en": "https://CTCustomsets.github.io/sets/HOK-files/img/105_Void Mass.png"
+			}
+		},
+		{
+			"name": "Gargant Gloom",
+			"rarity": "uncommon",
+			"mana_cost": "{6}{B}",
+			"type": "Creature — Insect Horror",
+			"collector_number": "83",
+			"image_uris": {
+				"en": "https://CTCustomsets.github.io/sets/HOK-files/img/83_Gargant Gloom.png"
+			}
+		},
+		{
+			"name": "Palestag",
+			"rarity": "mythic",
+			"mana_cost": "{2}{G}",
+			"type": "Legendary Enchantment Creature — Insect",
+			"collector_number": "172",
+			"image_uris": {
+				"en": "https://CTCustomsets.github.io/sets/HOK-files/img/172_Palestag.png"
+			}
+		},
+		{
+			"name": "Verdanir",
+			"rarity": "uncommon",
+			"mana_cost": "{G}",
+			"type": "Enchantment Creature — Insect",
+			"collector_number": "179",
+			"image_uris": {
+				"en": "https://CTCustomsets.github.io/sets/HOK-files/img/179_Verdanir.png"
+			}
+		},
+		{
+			"name": "Lost Lace",
+			"rarity": "mythic",
+			"mana_cost": "{B}{B}",
+			"type": "Legendary Enchantment Creature — Demigod Horror",
+			"collector_number": "90",
+			"image_uris": {
+				"en": "https://CTCustomsets.github.io/sets/HOK-files/img/90_Lost Lace.png"
+			}
+		},
+		{
+			"name": "Vesselbirthing",
+			"rarity": "uncommon",
+			"mana_cost": "{2}{B}{B}",
+			"type": "Sorcery",
+			"collector_number": "103",
+			"image_uris": {
+				"en": "https://CTCustomsets.github.io/sets/HOK-files/img/103_Vesselbirthing.png"
+			}
+		},
+		{
+			"name": "Into the Trash Pit",
+			"rarity": "uncommon",
+			"mana_cost": "{B}",
+			"type": "Instant",
+			"collector_number": "89",
+			"image_uris": {
+				"en": "https://CTCustomsets.github.io/sets/HOK-files/img/89_Into the Trash Pit.png"
+			}
+		},
+		{
+			"name": "Cartographer's Trail",
+			"rarity": "common",
+			"mana_cost": "{1}{G}",
+			"type": "Enchantment",
+			"collector_number": "149",
+			"image_uris": {
+				"en": "https://CTCustomsets.github.io/sets/HOK-files/img/149_Cartographer's Trail.png"
+			}
+		},
+		{
+			"name": "Whispers of Delirium",
+			"rarity": "rare",
+			"mana_cost": "{1}{U}",
+			"type": "Instant",
+			"collector_number": "72",
+			"image_uris": {
+				"en": "https://CTCustomsets.github.io/sets/HOK-files/img/72_Whispers of Delirium.png"
+			}
+		},
+		{
+			"name": "Runed Reflection",
+			"rarity": "common",
+			"mana_cost": "{1}{U}{U}",
+			"type": "Instant",
+			"collector_number": "60",
+			"image_uris": {
+				"en": "https://CTCustomsets.github.io/sets/HOK-files/img/60_Runed Reflection.png"
+			}
+		},
+		{
+			"name": "Deflect Intrusion",
+			"rarity": "uncommon",
+			"mana_cost": "{1}{U}",
+			"type": "Instant",
+			"collector_number": "46",
+			"image_uris": {
+				"en": "https://CTCustomsets.github.io/sets/HOK-files/img/46_Deflect Intrusion.png"
+			}
+		},
+		{
+			"name": "Oust from Dream",
+			"rarity": "common",
+			"mana_cost": "{2}{U}",
+			"type": "Sorcery",
+			"collector_number": "55",
+			"image_uris": {
+				"en": "https://CTCustomsets.github.io/sets/HOK-files/img/55_Oust from Dream.png"
+			}
+		},
+		{
+			"name": "The Wyrm's Rebirth",
+			"rarity": "rare",
+			"mana_cost": "{W}{U}{B}",
+			"type": "Enchantment — Saga",
+			"collector_number": "240",
+			"image_uris": {
+				"en": "https://CTCustomsets.github.io/sets/HOK-files/img/240_The Wyrm's Rebirth.png"
+			}
+		},
+		{
+			"name": "Moss Druid",
+			"rarity": "uncommon",
+			"mana_cost": "{1}{G}{G}",
+			"type": "Legendary Creature — Insect Druid",
+			"collector_number": "168",
+			"image_uris": {
+				"en": "https://CTCustomsets.github.io/sets/HOK-files/img/168_Moss Druid.png"
+			}
+		},
+		{
+			"name": "Botanical Plaza",
+			"rarity": "common",
+			"mana_cost": "",
+			"type": "Land",
+			"collector_number": "288",
+			"image_uris": {
+				"en": "https://CTCustomsets.github.io/sets/HOK-files/img/288_Botanical Plaza.png"
+			}
+		},
+		{
+			"name": "Racers' Ring",
+			"rarity": "common",
+			"mana_cost": "",
+			"type": "Land",
+			"collector_number": "294",
+			"image_uris": {
+				"en": "https://CTCustomsets.github.io/sets/HOK-files/img/294_Racers' Ring.png"
+			}
+		},
+		{
+			"name": "Tramway Station",
+			"rarity": "common",
+			"mana_cost": "",
+			"type": "Land",
+			"collector_number": "297",
+			"image_uris": {
+				"en": "https://CTCustomsets.github.io/sets/HOK-files/img/297_Tramway Station.png"
+			}
+		},
+		{
+			"name": "Waterfront District",
+			"rarity": "common",
+			"mana_cost": "",
+			"type": "Land",
+			"collector_number": "298",
+			"image_uris": {
+				"en": "https://CTCustomsets.github.io/sets/HOK-files/img/298_Waterfront District.png"
+			}
+		},
+		{
+			"name": "Skybridge Towers",
+			"rarity": "common",
+			"mana_cost": "",
+			"type": "Land",
+			"collector_number": "295",
+			"image_uris": {
+				"en": "https://CTCustomsets.github.io/sets/HOK-files/img/295_Skybridge Towers.png"
+			}
+		},
+		{
+			"name": "Cage in Runes",
+			"rarity": "uncommon",
+			"mana_cost": "{3}{W}",
+			"type": "Enchantment",
+			"collector_number": "5",
+			"image_uris": {
+				"en": "https://CTCustomsets.github.io/sets/HOK-files/img/5_Cage in Runes.png"
+			}
+		},
+		{
+			"name": "Reflexive Parry",
+			"rarity": "common",
+			"mana_cost": "{W}",
+			"type": "Instant",
+			"collector_number": "24",
+			"image_uris": {
+				"en": "https://CTCustomsets.github.io/sets/HOK-files/img/24_Reflexive Parry.png"
+			}
+		},
+		{
+			"name": "Beastling Call",
+			"rarity": "rare",
+			"mana_cost": "{2}{W}",
+			"type": "Sorcery",
+			"collector_number": "3",
+			"image_uris": {
+				"en": "https://CTCustomsets.github.io/sets/HOK-files/img/3_Beastling Call.png"
+			}
+		},
+		{
+			"name": "The Binding of Silk",
+			"rarity": "mythic",
+			"mana_cost": "{1}{W}",
+			"type": "Enchantment — Saga",
+			"collector_number": "4",
+			"image_uris": {
+				"en": "https://CTCustomsets.github.io/sets/HOK-files/img/4_The Binding of Silk.png"
+			}
+		},
+		{
+			"name": "Dregwheel",
+			"rarity": "common",
+			"mana_cost": "{1}{W}",
+			"type": "Enchantment Creature — Insect Horror",
+			"collector_number": "6",
+			"image_uris": {
+				"en": "https://CTCustomsets.github.io/sets/HOK-files/img/6_Dregwheel.png"
+			}
+		},
+		{
+			"name": "Faydown Leap",
+			"rarity": "uncommon",
+			"mana_cost": "{W}",
+			"type": "Sorcery",
+			"collector_number": "7",
+			"image_uris": {
+				"en": "https://CTCustomsets.github.io/sets/HOK-files/img/7_Faydown Leap.png"
+			}
+		},
+		{
+			"name": "Grand Reed",
+			"rarity": "uncommon",
+			"mana_cost": "{5}{W}{W}",
+			"type": "Creature — Insect Soldier Cleric",
+			"collector_number": "9",
+			"image_uris": {
+				"en": "https://CTCustomsets.github.io/sets/HOK-files/img/9_Grand Reed.png"
+			}
+		},
+		{
+			"name": "High Halls Maestro",
+			"rarity": "rare",
+			"mana_cost": "{2}{W}",
+			"type": "Creature — Insect Cleric",
+			"collector_number": "12",
+			"image_uris": {
+				"en": "https://CTCustomsets.github.io/sets/HOK-files/img/12_High Halls Maestro.png"
+			}
+		},
+		{
+			"name": "Pale Nails",
+			"rarity": "uncommon",
+			"mana_cost": "{3}{W}",
+			"type": "Instant",
+			"collector_number": "18",
+			"image_uris": {
+				"en": "https://CTCustomsets.github.io/sets/HOK-files/img/18_Pale Nails.png"
+			}
+		},
+		{
+			"name": "Pilgrim Hiker",
+			"rarity": "common",
+			"mana_cost": "{2}{W}",
+			"type": "Creature — Insect",
+			"collector_number": "20",
+			"image_uris": {
+				"en": "https://CTCustomsets.github.io/sets/HOK-files/img/20_Pilgrim Hiker.png"
+			}
+		},
+		{
+			"name": "Radiant Infection",
+			"rarity": "common",
+			"mana_cost": "{1}{W}",
+			"type": "Enchantment — Aura",
+			"collector_number": "23",
+			"image_uris": {
+				"en": "https://CTCustomsets.github.io/sets/HOK-files/img/23_Radiant Infection.png"
+			}
+		},
+		{
+			"name": "Thread Storm",
+			"rarity": "uncommon",
+			"mana_cost": "{3}{W}",
+			"type": "Instant",
+			"collector_number": "30",
+			"image_uris": {
+				"en": "https://CTCustomsets.github.io/sets/HOK-files/img/30_Thread Storm.png"
+			}
+		},
+		{
+			"name": "Warding Bell",
+			"rarity": "common",
+			"mana_cost": "{2}{W}",
+			"type": "Artifact — Charm",
+			"collector_number": "34",
+			"image_uris": {
+				"en": "https://CTCustomsets.github.io/sets/HOK-files/img/34_Warding Bell.png"
+			}
+		},
+		{
+			"name": "Wreath of Purity",
+			"rarity": "common",
+			"mana_cost": "{2}{W}",
+			"type": "Enchantment — Aura Charm",
+			"collector_number": "37",
+			"image_uris": {
+				"en": "https://CTCustomsets.github.io/sets/HOK-files/img/37_Wreath of Purity.png"
+			}
+		},
+		{
+			"name": "Crustcrag",
+			"rarity": "common",
+			"mana_cost": "{4}{U}",
+			"type": "Creature — Crab",
+			"collector_number": "44",
+			"image_uris": {
+				"en": "https://CTCustomsets.github.io/sets/HOK-files/img/44_Crustcrag.png"
+			}
+		},
+		{
+			"name": "Snared Silk",
+			"rarity": "uncommon",
+			"mana_cost": "{3}{U}{U}",
+			"type": "Instant",
+			"collector_number": "62",
+			"image_uris": {
+				"en": "https://CTCustomsets.github.io/sets/HOK-files/img/62_Snared Silk.png"
+			}
+		},
+		{
+			"name": "Farsight",
+			"rarity": "uncommon",
+			"mana_cost": "{U}",
+			"type": "Sorcery",
+			"collector_number": "49",
+			"image_uris": {
+				"en": "https://CTCustomsets.github.io/sets/HOK-files/img/49_Farsight.png"
+			}
+		},
+		{
+			"name": "Joni's Blessing",
+			"rarity": "rare",
+			"mana_cost": "{3}{U}{U}{U}",
+			"type": "Enchantment — Charm",
+			"collector_number": "52",
+			"image_uris": {
+				"en": "https://CTCustomsets.github.io/sets/HOK-files/img/52_Joni's Blessing.png"
+			}
+		},
+		{
+			"name": "Elegy of the Deep",
+			"rarity": "mythic",
+			"mana_cost": "{3}{U}",
+			"type": "Sorcery",
+			"collector_number": "47",
+			"image_uris": {
+				"en": "https://CTCustomsets.github.io/sets/HOK-files/img/47_Elegy of the Deep.png"
+			}
+		},
+		{
+			"name": "Plasmium Phial",
+			"rarity": "common",
+			"mana_cost": "{2}{U}",
+			"type": "Artifact",
+			"collector_number": "58",
+			"image_uris": {
+				"en": "https://CTCustomsets.github.io/sets/HOK-files/img/58_Plasmium Phial.png"
+			}
+		},
+		{
+			"name": "Pond Skipper",
+			"rarity": "common",
+			"mana_cost": "{U}",
+			"type": "Creature — Insect",
+			"collector_number": "59",
+			"image_uris": {
+				"en": "https://CTCustomsets.github.io/sets/HOK-files/img/59_Pond Skipper.png"
+			}
+		},
+		{
+			"name": "Fayforn, Downy Ancient",
+			"rarity": "mythic",
+			"mana_cost": "{6}{U}",
+			"type": "Legendary Creature — Elder Insect",
+			"collector_number": "50",
+			"image_uris": {
+				"en": "https://CTCustomsets.github.io/sets/HOK-files/img/50_Fayforn, Downy Ancient.png"
+			}
+		},
+		{
+			"name": "The Soul Master's Descent",
+			"rarity": "rare",
+			"mana_cost": "{1}{U}",
+			"type": "Enchantment — Saga",
+			"collector_number": "63",
+			"image_uris": {
+				"en": "https://CTCustomsets.github.io/sets/HOK-files/img/63_The Soul Master's Descent.png"
+			}
+		},
+		{
+			"name": "Watcher at the Edge",
+			"rarity": "rare",
+			"mana_cost": "{1}{U}",
+			"type": "Legendary Artifact",
+			"collector_number": "70",
+			"image_uris": {
+				"en": "https://CTCustomsets.github.io/sets/HOK-files/img/70_Watcher at the Edge.png"
+			}
+		},
+		{
+			"name": "Hallownest Dreams",
+			"rarity": "rare",
+			"mana_cost": "{3}{B}{B}",
+			"type": "Sorcery",
+			"collector_number": "87",
+			"image_uris": {
+				"en": "https://CTCustomsets.github.io/sets/HOK-files/img/87_Hallownest Dreams.png"
+			}
+		},
+		{
+			"name": "Husk Guard",
+			"rarity": "uncommon",
+			"mana_cost": "{3}{B}",
+			"type": "Creature — Zombie Insect Soldier",
+			"collector_number": "88",
+			"image_uris": {
+				"en": "https://CTCustomsets.github.io/sets/HOK-files/img/88_Husk Guard.png"
+			}
+		},
+		{
+			"name": "Muckmaggot Infestation",
+			"rarity": "common",
+			"mana_cost": "{1}{B}",
+			"type": "Enchantment — Aura",
+			"collector_number": "91",
+			"image_uris": {
+				"en": "https://CTCustomsets.github.io/sets/HOK-files/img/91_Muckmaggot Infestation.png"
+			}
+		},
+		{
+			"name": "Sharp Shadow",
+			"rarity": "uncommon",
+			"mana_cost": "{1}{B}{B}",
+			"type": "Enchantment — Aura Charm",
+			"collector_number": "97",
+			"image_uris": {
+				"en": "https://CTCustomsets.github.io/sets/HOK-files/img/97_Sharp Shadow.png"
+			}
+		},
+		{
+			"name": "Silk Snipper",
+			"rarity": "common",
+			"mana_cost": "{2}{B}",
+			"type": "Creature — Insect Serf",
+			"collector_number": "98",
+			"image_uris": {
+				"en": "https://CTCustomsets.github.io/sets/HOK-files/img/98_Silk Snipper.png"
+			}
+		},
+		{
+			"name": "Shade Reclamation",
+			"rarity": "rare",
+			"mana_cost": "{1}{B}",
+			"type": "Enchantment",
+			"collector_number": "94",
+			"image_uris": {
+				"en": "https://CTCustomsets.github.io/sets/HOK-files/img/94_Shade Reclamation.png"
+			}
+		},
+		{
+			"name": "Swamp Squit",
+			"rarity": "uncommon",
+			"mana_cost": "{1}{B}",
+			"type": "Creature — Insect",
+			"collector_number": "100",
+			"image_uris": {
+				"en": "https://CTCustomsets.github.io/sets/HOK-files/img/100_Swamp Squit.png"
+			}
+		},
+		{
+			"name": "Wafting Wingmould",
+			"rarity": "uncommon",
+			"mana_cost": "{2}{B}",
+			"type": "Artifact Creature — Horror",
+			"collector_number": "107",
+			"image_uris": {
+				"en": "https://CTCustomsets.github.io/sets/HOK-files/img/107_Wafting Wingmould.png"
+			}
+		},
+		{
+			"name": "Whispering Vaultkeeper",
+			"rarity": "uncommon",
+			"mana_cost": "{1}{B}{B}",
+			"type": "Creature — Insect Cleric",
+			"collector_number": "109",
+			"image_uris": {
+				"en": "https://CTCustomsets.github.io/sets/HOK-files/img/109_Whispering Vaultkeeper.png"
+			}
+		},
+		{
+			"name": "Paintmaster's Inspiration",
+			"rarity": "common",
+			"mana_cost": "{1}{R}",
+			"type": "Instant",
+			"collector_number": "132",
+			"image_uris": {
+				"en": "https://CTCustomsets.github.io/sets/HOK-files/img/132_Paintmaster's Inspiration.png"
+			}
+		},
+		{
+			"name": "Searing Lavalug",
+			"rarity": "common",
+			"mana_cost": "{3}{R}",
+			"type": "Creature — Elemental Slug",
+			"collector_number": "137",
+			"image_uris": {
+				"en": "https://CTCustomsets.github.io/sets/HOK-files/img/137_Searing Lavalug.png"
+			}
+		},
+		{
+			"name": "Skarr Retribution",
+			"rarity": "common",
+			"mana_cost": "{2}{R}",
+			"type": "Sorcery",
+			"collector_number": "138",
+			"image_uris": {
+				"en": "https://CTCustomsets.github.io/sets/HOK-files/img/138_Skarr Retribution.png"
+			}
+		},
+		{
+			"name": "Sting Shards",
+			"rarity": "common",
+			"mana_cost": "{R}",
+			"type": "Artifact",
+			"collector_number": "140",
+			"image_uris": {
+				"en": "https://CTCustomsets.github.io/sets/HOK-files/img/140_Sting Shards.png"
+			}
+		},
+		{
+			"name": "Dreaming of Greenpath",
+			"rarity": "rare",
+			"mana_cost": "{G}",
+			"type": "Sorcery",
+			"collector_number": "153",
+			"image_uris": {
+				"en": "https://CTCustomsets.github.io/sets/HOK-files/img/153_Dreaming of Greenpath.png"
+			}
+		},
+		{
+			"name": "Fractured Mask",
+			"rarity": "uncommon",
+			"mana_cost": "{G}{G}",
+			"type": "Artifact — Charm",
+			"collector_number": "156",
+			"image_uris": {
+				"en": "https://CTCustomsets.github.io/sets/HOK-files/img/156_Fractured Mask.png"
+			}
+		},
+		{
+			"name": "Fragile Strength",
+			"rarity": "common",
+			"mana_cost": "{G}",
+			"type": "Enchantment — Aura Charm",
+			"collector_number": "157",
+			"image_uris": {
+				"en": "https://CTCustomsets.github.io/sets/HOK-files/img/157_Fragile Strength.png"
+			}
+		},
+		{
+			"name": "Concealed Gahlia",
+			"rarity": "uncommon",
+			"mana_cost": "{2}{G}{G}",
+			"type": "Creature — Plant",
+			"collector_number": "151",
+			"image_uris": {
+				"en": "https://CTCustomsets.github.io/sets/HOK-files/img/151_Concealed Gahlia.png"
+			}
+		},
+		{
+			"name": "Expert Craftsbugship",
+			"rarity": "uncommon",
+			"mana_cost": "{R}{G}",
+			"type": "Instant",
+			"collector_number": "190",
+			"image_uris": {
+				"en": "https://CTCustomsets.github.io/sets/HOK-files/img/190_Expert Craftsbugship.png"
+			}
+		},
+		{
+			"name": "The Fall of Hallownest",
+			"rarity": "uncommon",
+			"mana_cost": "{1}{U}{R}",
+			"type": "Enchantment — Saga",
+			"collector_number": "191",
+			"image_uris": {
+				"en": "https://CTCustomsets.github.io/sets/HOK-files/img/191_The Fall of Hallownest.png"
+			}
+		},
+		{
+			"name": "Flintstone Flyer",
+			"rarity": "uncommon",
+			"mana_cost": "{2}{R}{W}",
+			"type": "Creature — Insect",
+			"collector_number": "192",
+			"image_uris": {
+				"en": "https://CTCustomsets.github.io/sets/HOK-files/img/192_Flintstone Flyer.png"
+			}
+		},
+		{
+			"name": "Grubberfly's Elegy",
+			"rarity": "rare",
+			"mana_cost": "{G/W}",
+			"type": "Enchantment — Aura Charm",
+			"collector_number": "249",
+			"image_uris": {
+				"en": "https://CTCustomsets.github.io/sets/HOK-files/img/249_Grubberfly's Elegy.png"
+			}
+		},
+		{
+			"name": "Ordaining the Vessel",
+			"rarity": "uncommon",
+			"mana_cost": "{2}{W}{W}",
+			"type": "Enchantment — Saga",
+			"collector_number": "17",
+			"image_uris": {
+				"en": "https://CTCustomsets.github.io/sets/HOK-files/img/17_Ordaining the Vessel.png"
+			}
+		},
+		{
+			"name": "Oro, Mato, and Sheo",
+			"rarity": "rare",
+			"mana_cost": "{3}{R}{G}{W}",
+			"type": "Legendary Creature — Insect Warrior Bard",
+			"collector_number": "211",
+			"image_uris": {
+				"en": "https://CTCustomsets.github.io/sets/HOK-files/img/211_Oro, Mato, and Sheo.png"
+			}
+		},
+		{
+			"name": "Quirrel's Journey",
+			"rarity": "uncommon",
+			"mana_cost": "{W}{U}",
+			"type": "Enchantment — Saga",
+			"collector_number": "216",
+			"image_uris": {
+				"en": "https://CTCustomsets.github.io/sets/HOK-files/img/216_Quirrel's Journey.png"
+			}
+		},
+		{
+			"name": "The Red Memory",
+			"rarity": "rare",
+			"mana_cost": "{X}{X}{R}{G}",
+			"type": "Sorcery",
+			"collector_number": "217",
+			"image_uris": {
+				"en": "https://CTCustomsets.github.io/sets/HOK-files/img/217_The Red Memory.png"
+			}
+		},
+		{
+			"name": "The Shamans of Pharloom",
+			"rarity": "rare",
+			"mana_cost": "{3}{B}{R}{G}",
+			"type": "Legendary Creature — Snail Shaman",
+			"collector_number": "219",
+			"image_uris": {
+				"en": "https://CTCustomsets.github.io/sets/HOK-files/img/219_The Shamans of Pharloom.png"
+			}
+		},
+		{
+			"name": "Shellwood Gnat",
+			"rarity": "uncommon",
+			"mana_cost": "{1}{G}{U}",
+			"type": "Creature — Insect",
+			"collector_number": "220",
+			"image_uris": {
+				"en": "https://CTCustomsets.github.io/sets/HOK-files/img/220_Shellwood Gnat.png"
+			}
+		},
+		{
+			"name": "Stalking Grimmkin",
+			"rarity": "uncommon",
+			"mana_cost": "{B}{R}",
+			"type": "Enchantment Creature — Nightmare",
+			"collector_number": "228",
+			"image_uris": {
+				"en": "https://CTCustomsets.github.io/sets/HOK-files/img/228_Stalking Grimmkin.png"
+			}
+		},
+		{
+			"name": "Tallcraw Juror",
+			"rarity": "uncommon",
+			"mana_cost": "{U}{B}",
+			"type": "Creature — Insect Rogue Advisor",
+			"collector_number": "231",
+			"image_uris": {
+				"en": "https://CTCustomsets.github.io/sets/HOK-files/img/231_Tallcraw Juror.png"
+			}
+		},
+		{
+			"name": "Threefold Melody",
+			"rarity": "rare",
+			"mana_cost": "{2}{W}{U}{B}",
+			"type": "Sorcery",
+			"collector_number": "232",
+			"image_uris": {
+				"en": "https://CTCustomsets.github.io/sets/HOK-files/img/232_Threefold Melody.png"
+			}
+		},
+		{
+			"name": "The Traitor Lord",
+			"rarity": "rare",
+			"mana_cost": "{1}{R}{R}{W}",
+			"type": "Legendary Creature — Insect Lord",
+			"collector_number": "234",
+			"image_uris": {
+				"en": "https://CTCustomsets.github.io/sets/HOK-files/img/234_The Traitor Lord.png"
+			}
+		},
+		{
+			"name": "Unravelled Choirmaster",
+			"rarity": "uncommon",
+			"mana_cost": "{4}{W}{B}",
+			"type": "Enchantment Creature — Horror",
+			"collector_number": "235",
+			"image_uris": {
+				"en": "https://CTCustomsets.github.io/sets/HOK-files/img/235_Unravelled Choirmaster.png"
+			}
+		},
+		{
+			"name": "Architect's Crest",
+			"rarity": "uncommon",
+			"mana_cost": "{B/R}{R/G}",
+			"type": "Enchantment — Aura",
+			"collector_number": "244",
+			"image_uris": {
+				"en": "https://CTCustomsets.github.io/sets/HOK-files/img/244_Architect's Crest.png"
+			}
+		},
+		{
+			"name": "Hunter's Crest",
+			"rarity": "uncommon",
+			"mana_cost": "{R/G}{G/W}",
+			"type": "Enchantment — Aura",
+			"collector_number": "250",
+			"image_uris": {
+				"en": "https://CTCustomsets.github.io/sets/HOK-files/img/250_Hunter's Crest.png"
+			}
+		},
+		{
+			"name": "Reaper's Crest",
+			"rarity": "uncommon",
+			"mana_cost": "{U/B}{B/R}",
+			"type": "Enchantment — Aura",
+			"collector_number": "256",
+			"image_uris": {
+				"en": "https://CTCustomsets.github.io/sets/HOK-files/img/256_Reaper's Crest.png"
+			}
+		},
+		{
+			"name": "Shaman's Crest",
+			"rarity": "uncommon",
+			"mana_cost": "{G/W}{W/U}",
+			"type": "Enchantment — Aura",
+			"collector_number": "259",
+			"image_uris": {
+				"en": "https://CTCustomsets.github.io/sets/HOK-files/img/259_Shaman's Crest.png"
+			}
+		},
+		{
+			"name": "Wanderer's Crest",
+			"rarity": "uncommon",
+			"mana_cost": "{W/U}{U/B}",
+			"type": "Enchantment — Aura",
+			"collector_number": "262",
+			"image_uris": {
+				"en": "https://CTCustomsets.github.io/sets/HOK-files/img/262_Wanderer's Crest.png"
+			}
+		},
+		{
+			"name": "The Armor of Hegemol",
+			"rarity": "rare",
+			"mana_cost": "{6}",
+			"type": "Legendary Artifact — Equipment",
+			"collector_number": "270",
+			"image_uris": {
+				"en": "https://CTCustomsets.github.io/sets/HOK-files/img/270_The Armor of Hegemol.png"
+			}
+		},
+		{
+			"name": "Pale Oil",
+			"rarity": "uncommon",
+			"mana_cost": "{2}",
+			"type": "Artifact",
+			"collector_number": "279",
+			"image_uris": {
+				"en": "https://CTCustomsets.github.io/sets/HOK-files/img/279_Pale Oil.png"
+			}
+		},
+		{
+			"name": "Rosary Cannon",
+			"rarity": "rare",
+			"mana_cost": "{2}",
+			"type": "Artifact — Equipment",
+			"collector_number": "280",
+			"image_uris": {
+				"en": "https://CTCustomsets.github.io/sets/HOK-files/img/280_Rosary Cannon.png"
+			}
+		},
+		{
+			"name": "Blasted Steps",
+			"rarity": "uncommon",
+			"mana_cost": "",
+			"type": "Land — Plains",
+			"collector_number": "287",
+			"image_uris": {
+				"en": "https://CTCustomsets.github.io/sets/HOK-files/img/287_Blasted Steps.png"
+			}
+		},
+		{
+			"name": "The Cradle, Pharloom's Pinnacle",
+			"rarity": "rare",
+			"mana_cost": "",
+			"type": "Legendary Land",
+			"collector_number": "289",
+			"image_uris": {
+				"en": "https://CTCustomsets.github.io/sets/HOK-files/img/289_The Cradle, Pharloom's Pinnacle.png"
+			}
+		},
+		{
+			"name": "Crystal Peak",
+			"rarity": "uncommon",
+			"mana_cost": "",
+			"type": "Land — Mountain",
+			"collector_number": "290",
+			"image_uris": {
+				"en": "https://CTCustomsets.github.io/sets/HOK-files/img/290_Crystal Peak.png"
+			}
+		},
+		{
+			"name": "Far Fields",
+			"rarity": "uncommon",
+			"mana_cost": "",
+			"type": "Land — Forest",
+			"collector_number": "291",
+			"image_uris": {
+				"en": "https://CTCustomsets.github.io/sets/HOK-files/img/291_Far Fields.png"
+			}
+		},
+		{
+			"name": "Forgotten Crossroads",
+			"rarity": "common",
+			"mana_cost": "",
+			"type": "Land",
+			"collector_number": "292",
+			"image_uris": {
+				"en": "https://CTCustomsets.github.io/sets/HOK-files/img/292_Forgotten Crossroads.png"
+			}
+		},
+		{
+			"name": "Fungal Wastes",
+			"rarity": "uncommon",
+			"mana_cost": "",
+			"type": "Land — Swamp",
+			"collector_number": "293",
+			"image_uris": {
+				"en": "https://CTCustomsets.github.io/sets/HOK-files/img/293_Fungal Wastes.png"
+			}
+		},
+		{
+			"name": "Bardoon, Old Caterpillar",
+			"rarity": "uncommon",
+			"mana_cost": "{6}{U}{U}",
+			"type": "Legendary Creature — Elder Insect",
+			"collector_number": "40",
+			"image_uris": {
+				"en": "https://CTCustomsets.github.io/sets/HOK-files/img/40_Bardoon, Old Caterpillar.png"
+			}
+		},
+		{
+			"name": "Commit to Memorium",
+			"rarity": "uncommon",
+			"mana_cost": "{U/R}",
+			"type": "Sorcery",
+			"collector_number": "245",
+			"image_uris": {
+				"en": "https://CTCustomsets.github.io/sets/HOK-files/img/245_Commit to Memorium.png"
+			}
+		},
+		{
+			"name": "Plains",
+			"rarity": "common",
+			"mana_cost": "",
+			"type": "Basic Land — Plains",
+			"collector_number": "299",
+			"image_uris": {
+				"en": "https://CTCustomsets.github.io/sets/HOK-files/img/299_Plains.png"
+			}
+		},
+		{
+			"name": "Swamp",
+			"rarity": "common",
+			"mana_cost": "",
+			"type": "Basic Land — Swamp",
+			"collector_number": "303",
+			"image_uris": {
+				"en": "https://CTCustomsets.github.io/sets/HOK-files/img/303_Swamp.png"
+			}
+		},
+		{
+			"name": "Forest",
+			"rarity": "common",
+			"mana_cost": "",
+			"type": "Basic Land — Forest",
+			"collector_number": "308",
+			"image_uris": {
+				"en": "https://CTCustomsets.github.io/sets/HOK-files/img/308_Forest.png"
+			}
+		},
+		{
+			"name": "Mountain",
+			"rarity": "common",
+			"mana_cost": "",
+			"type": "Basic Land — Mountain",
+			"collector_number": "306",
+			"image_uris": {
+				"en": "https://CTCustomsets.github.io/sets/HOK-files/img/306_Mountain.png"
+			}
+		},
+		{
+			"name": "Island",
+			"rarity": "common",
+			"mana_cost": "",
+			"type": "Basic Land — Island",
+			"collector_number": "301",
+			"image_uris": {
+				"en": "https://CTCustomsets.github.io/sets/HOK-files/img/301_Island.png"
+			}
+		},
+		{
+			"name": "Mountain",
+			"rarity": "common",
+			"mana_cost": "",
+			"type": "Basic Land — Mountain",
+			"collector_number": "305",
+			"image_uris": {
+				"en": "https://CTCustomsets.github.io/sets/HOK-files/img/305_Mountain.png"
+			}
+		},
+		{
+			"name": "Forest",
+			"rarity": "common",
+			"mana_cost": "",
+			"type": "Basic Land — Forest",
+			"collector_number": "307",
+			"image_uris": {
+				"en": "https://CTCustomsets.github.io/sets/HOK-files/img/307_Forest.png"
+			}
+		},
+		{
+			"name": "Plains",
+			"rarity": "common",
+			"mana_cost": "",
+			"type": "Basic Land — Plains",
+			"collector_number": "300",
+			"image_uris": {
+				"en": "https://CTCustomsets.github.io/sets/HOK-files/img/300_Plains.png"
+			}
+		},
+		{
+			"name": "Swamp",
+			"rarity": "common",
+			"mana_cost": "",
+			"type": "Basic Land — Swamp",
+			"collector_number": "304",
+			"image_uris": {
+				"en": "https://CTCustomsets.github.io/sets/HOK-files/img/304_Swamp.png"
+			}
+		},
+		{
+			"name": "Island",
+			"rarity": "common",
+			"mana_cost": "",
+			"type": "Basic Land — Island",
+			"collector_number": "302",
+			"image_uris": {
+				"en": "https://CTCustomsets.github.io/sets/HOK-files/img/302_Island.png"
+			}
+		},
+		{
+			"name": "Silkspun Knowledge",
+			"rarity": "uncommon",
+			"mana_cost": "{2}{U}{U}",
+			"type": "Instant",
+			"collector_number": "61",
+			"image_uris": {
+				"en": "https://CTCustomsets.github.io/sets/HOK-files/img/61_Silkspun Knowledge.png"
+			}
+		},
+		{
+			"name": "Wish: My Missing Courier",
+			"rarity": "common",
+			"mana_cost": "{U}",
+			"type": "Enchantment",
+			"collector_number": "73",
+			"image_uris": {
+				"en": "https://CTCustomsets.github.io/sets/HOK-files/img/73_Wish: My Missing Courier.png"
+			}
+		},
+		{
+			"name": "Wyrm's Insight",
+			"rarity": "rare",
+			"mana_cost": "{2}{U}",
+			"type": "Enchantment",
+			"collector_number": "74",
+			"image_uris": {
+				"en": "https://CTCustomsets.github.io/sets/HOK-files/img/74_Wyrm's Insight.png"
+			}
+		},
+		{
+			"name": "Stuck in the Slab",
+			"rarity": "common",
+			"mana_cost": "{2}{U}",
+			"type": "Instant",
+			"collector_number": "68",
+			"image_uris": {
+				"en": "https://CTCustomsets.github.io/sets/HOK-files/img/68_Stuck in the Slab.png"
+			}
+		},
+		{
+			"name": "Cogwork Mockery",
+			"rarity": "rare",
+			"mana_cost": "{1}{U}",
+			"type": "Instant",
+			"collector_number": "43",
+			"image_uris": {
+				"en": "https://CTCustomsets.github.io/sets/HOK-files/img/43_Cogwork Mockery.png"
+			}
+		},
+		{
+			"name": "Howling Wraiths",
+			"rarity": "uncommon",
+			"mana_cost": "{4}{U}",
+			"type": "Instant",
+			"collector_number": "51",
+			"image_uris": {
+				"en": "https://CTCustomsets.github.io/sets/HOK-files/img/51_Howling Wraiths.png"
+			}
+		},
+		{
+			"name": "Karak Gor",
+			"rarity": "uncommon",
+			"mana_cost": "{6}{U}",
+			"type": "Enchantment Creature — Crab Warrior",
+			"collector_number": "53",
+			"image_uris": {
+				"en": "https://CTCustomsets.github.io/sets/HOK-files/img/53_Karak Gor.png"
+			}
+		},
+		{
+			"name": "Watcher Knight",
+			"rarity": "rare",
+			"mana_cost": "{4}{U}",
+			"type": "Creature — Zombie Insect Knight",
+			"collector_number": "71",
+			"image_uris": {
+				"en": "https://CTCustomsets.github.io/sets/HOK-files/img/71_Watcher Knight.png"
+			}
+		},
+		{
+			"name": "Volt Twister",
+			"rarity": "common",
+			"mana_cost": "{3}{U}",
+			"type": "Creature — Insect Warlock",
+			"collector_number": "69",
+			"image_uris": {
+				"en": "https://CTCustomsets.github.io/sets/HOK-files/img/69_Volt Twister.png"
+			}
+		},
+		{
+			"name": "Crystal Heart",
+			"rarity": "uncommon",
+			"mana_cost": "{3}{R}",
+			"type": "Instant",
+			"collector_number": "117",
+			"image_uris": {
+				"en": "https://CTCustomsets.github.io/sets/HOK-files/img/117_Crystal Heart.png"
+			}
+		},
+		{
+			"name": "Shade Soul",
+			"rarity": "uncommon",
+			"mana_cost": "{4}{B}",
+			"type": "Instant",
+			"collector_number": "95",
+			"image_uris": {
+				"en": "https://CTCustomsets.github.io/sets/HOK-files/img/95_Shade Soul.png"
+			}
+		},
+		{
+			"name": "Blistering Explorations",
+			"rarity": "common",
+			"mana_cost": "{R}",
+			"type": "Instant",
+			"collector_number": "112",
+			"image_uris": {
+				"en": "https://CTCustomsets.github.io/sets/HOK-files/img/112_Blistering Explorations.png"
+			}
+		},
+		{
+			"name": "Gleam of Greed",
+			"rarity": "rare",
+			"mana_cost": "{1}{R}",
+			"type": "Enchantment",
+			"collector_number": "126",
+			"image_uris": {
+				"en": "https://CTCustomsets.github.io/sets/HOK-files/img/126_Gleam of Greed.png"
+			}
+		},
+		{
+			"name": "Radical Treatment",
+			"rarity": "mythic",
+			"mana_cost": "{1}{R}{R}",
+			"type": "Sorcery",
+			"collector_number": "133",
+			"image_uris": {
+				"en": "https://CTCustomsets.github.io/sets/HOK-files/img/133_Radical Treatment.png"
+			}
+		},
+		{
+			"name": "Godtune",
+			"rarity": "rare",
+			"mana_cost": "{R}",
+			"type": "Sorcery",
+			"collector_number": "127",
+			"image_uris": {
+				"en": "https://CTCustomsets.github.io/sets/HOK-files/img/127_Godtune.png"
+			}
+		},
+		{
+			"name": "Explosive Stagecraft",
+			"rarity": "common",
+			"mana_cost": "{X}{R}{R}",
+			"type": "Sorcery",
+			"collector_number": "119",
+			"image_uris": {
+				"en": "https://CTCustomsets.github.io/sets/HOK-files/img/119_Explosive Stagecraft.png"
+			}
+		},
+		{
+			"name": "Claw Mirror Deflection",
+			"rarity": "uncommon",
+			"mana_cost": "{3}{R}",
+			"type": "Instant",
+			"collector_number": "116",
+			"image_uris": {
+				"en": "https://CTCustomsets.github.io/sets/HOK-files/img/116_Claw Mirror Deflection.png"
+			}
+		},
+		{
+			"name": "Tool Mastery",
+			"rarity": "uncommon",
+			"mana_cost": "{R}{R}",
+			"type": "Instant",
+			"collector_number": "143",
+			"image_uris": {
+				"en": "https://CTCustomsets.github.io/sets/HOK-files/img/143_Tool Mastery.png"
+			}
+		},
+		{
+			"name": "Sharpdart",
+			"rarity": "uncommon",
+			"mana_cost": "{3}{G}",
+			"type": "Instant",
+			"collector_number": "175",
+			"image_uris": {
+				"en": "https://CTCustomsets.github.io/sets/HOK-files/img/175_Sharpdart.png"
+			}
+		},
+		{
+			"name": "Relic Sale",
+			"rarity": "uncommon",
+			"mana_cost": "{1}{R}",
+			"type": "Sorcery",
+			"collector_number": "134",
+			"image_uris": {
+				"en": "https://CTCustomsets.github.io/sets/HOK-files/img/134_Relic Sale.png"
+			}
+		},
+		{
+			"name": "Savage Beastfly",
+			"rarity": "mythic",
+			"mana_cost": "{4}{R}",
+			"type": "Creature — Insect Beast",
+			"collector_number": "136",
+			"image_uris": {
+				"en": "https://CTCustomsets.github.io/sets/HOK-files/img/136_Savage Beastfly.png"
+			}
+		},
+		{
+			"name": "Hive Knight",
+			"rarity": "rare",
+			"mana_cost": "{4}{G}{G}",
+			"type": "Creature — Insect Knight",
+			"collector_number": "160",
+			"image_uris": {
+				"en": "https://CTCustomsets.github.io/sets/HOK-files/img/160_Hive Knight.png"
+			}
+		},
+		{
+			"name": "The Hunter of Hallownest",
+			"rarity": "rare",
+			"mana_cost": "{9}{G}{G}",
+			"type": "Legendary Creature — Insect",
+			"collector_number": "161",
+			"image_uris": {
+				"en": "https://CTCustomsets.github.io/sets/HOK-files/img/161_The Hunter of Hallownest.png"
+			}
+		},
+		{
+			"name": "Quirrel, Disciple of Monomon",
+			"rarity": "rare",
+			"mana_cost": "{2}{W}{U}",
+			"type": "Legendary Creature — Insect",
+			"collector_number": "215",
+			"image_uris": {
+				"en": "https://CTCustomsets.github.io/sets/HOK-files/img/215_Quirrel, Disciple of Monomon.png"
+			}
+		},
+		{
+			"name": "White Defender Ogrim",
+			"rarity": "rare",
+			"mana_cost": "{3}{W}{W}{U}",
+			"type": "Legendary Enchantment Creature — Insect Knight",
+			"collector_number": "238",
+			"image_uris": {
+				"en": "https://CTCustomsets.github.io/sets/HOK-files/img/238_White Defender Ogrim.png"
+			}
+		},
+		{
+			"name": "Transmogrified Plasmid",
+			"rarity": "uncommon",
+			"mana_cost": "{W/U}",
+			"type": "Creature — Worm Mutant",
+			"collector_number": "260",
+			"image_uris": {
+				"en": "https://CTCustomsets.github.io/sets/HOK-files/img/260_Transmogrified Plasmid.png"
+			}
+		},
+		{
+			"name": "Lacquer Delivery",
+			"rarity": "uncommon",
+			"mana_cost": "{W/U}{W/U}",
+			"type": "Instant",
+			"collector_number": "251",
+			"image_uris": {
+				"en": "https://CTCustomsets.github.io/sets/HOK-files/img/251_Lacquer Delivery.png"
+			}
+		},
+		{
+			"name": "Grub Hunt",
+			"rarity": "rare",
+			"mana_cost": "{X}{B}{R}{G}",
+			"type": "Sorcery",
+			"collector_number": "199",
+			"image_uris": {
+				"en": "https://CTCustomsets.github.io/sets/HOK-files/img/199_Grub Hunt.png"
+			}
+		},
+		{
+			"name": "Whispering Roots",
+			"rarity": "uncommon",
+			"mana_cost": "{G}{W}{U}",
+			"type": "Enchantment",
+			"collector_number": "237",
+			"image_uris": {
+				"en": "https://CTCustomsets.github.io/sets/HOK-files/img/237_Whispering Roots.png"
+			}
+		},
+		{
+			"name": "Soul Totem",
+			"rarity": "uncommon",
+			"mana_cost": "{1}{U}{B}{R}",
+			"type": "Artifact",
+			"collector_number": "227",
+			"image_uris": {
+				"en": "https://CTCustomsets.github.io/sets/HOK-files/img/227_Soul Totem.png"
+			}
+		},
+		{
+			"name": "The Last Dive",
+			"rarity": "rare",
+			"mana_cost": "{3}{U}{B}{R}",
+			"type": "Sorcery",
+			"collector_number": "203",
+			"image_uris": {
+				"en": "https://CTCustomsets.github.io/sets/HOK-files/img/203_The Last Dive.png"
+			}
+		},
+		{
+			"name": "Tipp & Pill, Couriers",
+			"rarity": "rare",
+			"mana_cost": "{2}{G}{W}{U}",
+			"type": "Legendary Creature — Insect Scout",
+			"collector_number": "233",
+			"image_uris": {
+				"en": "https://CTCustomsets.github.io/sets/HOK-files/img/233_Tipp & Pill, Couriers.png"
+			}
+		},
+		{
+			"name": "Horror",
+			"rarity": "common",
+			"mana_cost": "",
+			"type": "Token Artifact Creature — Horror",
+			"collector_number": "4",
+			"image_uris": {
+				"en": "https://CTCustomsets.github.io/sets/HOK-files/img/4_Horror.png"
+			}
+		},
+		{
+			"name": "Mask",
+			"rarity": "common",
+			"mana_cost": "",
+			"type": "Token Enchantment — Aura",
+			"collector_number": "3",
+			"image_uris": {
+				"en": "https://CTCustomsets.github.io/sets/HOK-files/img/3_Mask.png"
+			}
+		},
+		{
+			"name": "Insect",
+			"rarity": "common",
+			"mana_cost": "",
+			"type": "Token Creature — Insect",
+			"collector_number": "2",
+			"image_uris": {
+				"en": "https://CTCustomsets.github.io/sets/HOK-files/img/2_Insect.png"
+			}
+		},
+		{
+			"name": "Insect",
+			"rarity": "common",
+			"mana_cost": "",
+			"type": "Token Creature — Insect",
+			"collector_number": "9",
+			"image_uris": {
+				"en": "https://CTCustomsets.github.io/sets/HOK-files/img/9_Insect.png"
+			}
+		},
+		{
+			"name": "Wish: Hero's Call",
+			"rarity": "common",
+			"mana_cost": "",
+			"type": "Emblem",
+			"collector_number": "11",
+			"image_uris": {
+				"en": "https://CTCustomsets.github.io/sets/HOK-files/img/11_Wish: Hero's Call.png"
+			}
+		},
+		{
+			"name": "Shade",
+			"rarity": "common",
+			"mana_cost": "",
+			"type": "Token Creature — Shade",
+			"collector_number": "6",
+			"image_uris": {
+				"en": "https://CTCustomsets.github.io/sets/HOK-files/img/6_Shade.png"
+			}
+		},
+		{
+			"name": "Map",
+			"rarity": "common",
+			"mana_cost": "",
+			"type": "Token Artifact — Map",
+			"collector_number": "14",
+			"image_uris": {
+				"en": "https://CTCustomsets.github.io/sets/HOK-files/img/14_Map.png"
+			}
+		},
+		{
+			"name": "Food",
+			"rarity": "common",
+			"mana_cost": "",
+			"type": "Token Artifact — Food",
+			"collector_number": "12",
+			"image_uris": {
+				"en": "https://CTCustomsets.github.io/sets/HOK-files/img/12_Food.png"
+			}
+		},
+		{
+			"name": "Treasure",
+			"rarity": "common",
+			"mana_cost": "",
+			"type": "Token Artifact — Treasure",
+			"collector_number": "15",
+			"image_uris": {
+				"en": "https://CTCustomsets.github.io/sets/HOK-files/img/15_Treasure.png"
+			}
+		},
+		{
+			"name": "Spider",
+			"rarity": "common",
+			"mana_cost": "",
+			"type": "Token Creature — Spider",
+			"collector_number": "8",
+			"image_uris": {
+				"en": "https://CTCustomsets.github.io/sets/HOK-files/img/8_Spider.png"
+			}
+		},
+		{
+			"name": "Spirit",
+			"rarity": "common",
+			"mana_cost": "",
+			"type": "Token Enchantment Creature — Spirit",
+			"collector_number": "1",
+			"image_uris": {
+				"en": "https://CTCustomsets.github.io/sets/HOK-files/img/1_Spirit.png"
+			}
+		},
+		{
+			"name": "Lost Garmond",
+			"rarity": "common",
+			"mana_cost": "",
+			"type": "Legendary Token Creature — Insect Horror",
+			"collector_number": "5",
+			"image_uris": {
+				"en": "https://CTCustomsets.github.io/sets/HOK-files/img/5_Lost Garmond.png"
+			}
+		},
+		{
+			"name": "The Mantis Lords",
+			"rarity": "rare",
+			"mana_cost": "{1}{G}{G}{G}",
+			"type": "Legendary Creature — Insect Lord",
+			"collector_number": "165",
+			"image_uris": {
+				"en": "https://CTCustomsets.github.io/sets/HOK-files/img/165_The Mantis Lords.png"
+			}
+		},
+		{
+			"name": "Shade Avatar",
+			"rarity": "common",
+			"mana_cost": "",
+			"type": "Token Creature — Shade Avatar",
+			"collector_number": "7",
+			"image_uris": {
+				"en": "https://CTCustomsets.github.io/sets/HOK-files/img/7_Shade Avatar.png"
+			}
+		},
+		{
+			"name": "Insect",
+			"rarity": "common",
+			"mana_cost": "",
+			"type": "Token Artifact Creature — Insect",
+			"collector_number": "13",
+			"image_uris": {
+				"en": "https://CTCustomsets.github.io/sets/HOK-files/img/13_Insect.png"
+			}
+		},
+		{
+			"name": "Silkshot",
+			"rarity": "mythic",
+			"mana_cost": "{2}",
+			"type": "Artifact — Equipment",
+			"collector_number": "283",
+			"image_uris": {
+				"en": "https://CTCustomsets.github.io/sets/HOK-files/img/283_Silkshot.png"
+			}
+		},
+		{
+			"name": "Flintslate",
+			"rarity": "common",
+			"mana_cost": "{3}{R}",
+			"type": "Artifact — Equipment Charm",
+			"collector_number": "122",
+			"image_uris": {
+				"en": "https://CTCustomsets.github.io/sets/HOK-files/img/122_Flintslate.png"
+			}
+		},
+		{
+			"name": "Mantis Claw",
+			"rarity": "common",
+			"mana_cost": "{2}{G}",
+			"type": "Artifact — Equipment Charm",
+			"collector_number": "164",
+			"image_uris": {
+				"en": "https://CTCustomsets.github.io/sets/HOK-files/img/164_Mantis Claw.png"
+			}
+		},
+		{
+			"name": "Throwing Ring",
+			"rarity": "common",
+			"mana_cost": "{W}",
+			"type": "Artifact — Equipment",
+			"collector_number": "31",
+			"image_uris": {
+				"en": "https://CTCustomsets.github.io/sets/HOK-files/img/31_Throwing Ring.png"
+			}
+		},
+		{
+			"name": "Pollip Pouch",
+			"rarity": "common",
+			"mana_cost": "{2}{B}",
+			"type": "Artifact — Equipment Charm",
+			"collector_number": "93",
+			"image_uris": {
+				"en": "https://CTCustomsets.github.io/sets/HOK-files/img/93_Pollip Pouch.png"
+			}
+		},
+		{
+			"name": "Faded Memory Crystal",
+			"rarity": "common",
+			"mana_cost": "{3}{U}",
+			"type": "Artifact — Equipment Charm",
+			"collector_number": "48",
+			"image_uris": {
+				"en": "https://CTCustomsets.github.io/sets/HOK-files/img/48_Faded Memory Crystal.png"
+			}
+		},
+		{
+			"name": "Teacher's Archives",
+			"rarity": "uncommon",
+			"mana_cost": "",
+			"type": "Land — Island",
+			"collector_number": "296",
+			"image_uris": {
+				"en": "https://CTCustomsets.github.io/sets/HOK-files/img/296_Teacher's Archives.png"
+			}
+		},
+		{
+			"name": "Skynx",
+			"rarity": "uncommon",
+			"mana_cost": "{2}{U}{B}{R}",
+			"type": "Legendary Creature — Insect Horror",
+			"collector_number": "224",
+			"image_uris": {
+				"en": "https://CTCustomsets.github.io/sets/HOK-files/img/224_Skynx.png"
+			}
+		},
+		{
+			"name": "Alchemist Zylotol",
+			"rarity": "rare",
+			"mana_cost": "{G/W}{W}{W/U}",
+			"type": "Legendary Creature — Insect Scientist",
+			"collector_number": "243",
+			"image_uris": {
+				"en": "https://CTCustomsets.github.io/sets/HOK-files/img/243_Alchemist Zylotol.png"
+			}
+		},
+		{
+			"name": "Plasmified Ecology",
+			"rarity": "mythic",
+			"mana_cost": "{2}{G}{W}{U}",
+			"type": "Sorcery",
+			"collector_number": "214",
+			"image_uris": {
+				"en": "https://CTCustomsets.github.io/sets/HOK-files/img/214_Plasmified Ecology.png"
+			}
+		},
+		{
+			"name": "Relic Seeker Scrounge",
+			"rarity": "rare",
+			"mana_cost": "{W/U}{U}{U/B}",
+			"type": "Legendary Creature — Insect Citizen",
+			"collector_number": "257",
+			"image_uris": {
+				"en": "https://CTCustomsets.github.io/sets/HOK-files/img/257_Relic Seeker Scrounge.png"
+			}
+		},
+		{
+			"name": "Swarming Vaultborn",
+			"rarity": "uncommon",
+			"mana_cost": "{1}{W}{U}{B}",
+			"type": "Creature — Insect Cleric",
+			"collector_number": "230",
+			"image_uris": {
+				"en": "https://CTCustomsets.github.io/sets/HOK-files/img/230_Swarming Vaultborn.png"
+			}
+		},
+		{
+			"name": "Zango, Lost to Lifeblood",
+			"rarity": "uncommon",
+			"mana_cost": "{X}{G}{W}{U}",
+			"type": "Legendary Creature — Insect Mutant",
+			"collector_number": "241",
+			"image_uris": {
+				"en": "https://CTCustomsets.github.io/sets/HOK-files/img/241_Zango, Lost to Lifeblood.png"
+			}
+		},
+		{
+			"name": "Pin Master Plinny",
+			"rarity": "mythic",
+			"mana_cost": "{1}{R}{G}{W}",
+			"type": "Legendary Creature — Insect Artificer",
+			"collector_number": "213",
+			"image_uris": {
+				"en": "https://CTCustomsets.github.io/sets/HOK-files/img/213_Pin Master Plinny.png"
+			}
+		},
+		{
+			"name": "Salubra, Charm Lover",
+			"rarity": "rare",
+			"mana_cost": "{B/R}{R}{R/G}",
+			"type": "Legendary Creature — Insect Artificer",
+			"collector_number": "258",
+			"image_uris": {
+				"en": "https://CTCustomsets.github.io/sets/HOK-files/img/258_Salubra, Charm Lover.png"
+			}
+		},
+		{
+			"name": "Conquering the Colloseum",
+			"rarity": "mythic",
+			"mana_cost": "{U}{B}{R}",
+			"type": "Enchantment — Saga",
+			"collector_number": "185",
+			"image_uris": {
+				"en": "https://CTCustomsets.github.io/sets/HOK-files/img/185_Conquering the Colloseum.png"
+			}
+		},
+		{
+			"name": "Zi, Seeker of Steel",
+			"rarity": "uncommon",
+			"mana_cost": "{1}{B}{R}{G}",
+			"type": "Legendary Artifact Creature — Insect Cleric",
+			"collector_number": "242",
+			"image_uris": {
+				"en": "https://CTCustomsets.github.io/sets/HOK-files/img/242_Zi, Seeker of Steel.png"
+			}
+		}
+	]
+
+[rare(1)]
+	2 Haunted Threads
+	2 Kingsoul
+	2 The Radiance
+	2 Second Sentinel
+	2 Shrine Guardian Seth
+	1 The Trials of Godhome
+	2 The White Lady
+	2 Passing of the Age
+	2 The Collector
+	2 The First Sinner
+	2 Focus the Void
+	2 The Pale King
+	2 Traverse the Path
+	1 Void Heart
+	2 Brooding Mawlek
+	2 Father of the Flame
+	2 Gurr the Outcast
+	2 The Last Stag
+	2 Sly, Dirtmouth Shopkeep
+	2 Trobbio, Master of the Stage
+	2 Bitter Evolution
+	2 Cornifer, Intrepid Mapmaker
+	2 The Green Prince
+	2 Unn, Dreamer of Green
+	1 Wish: Hero's Call
+	2 Bell-Eater
+	2 Crust King Khann
+	2 Flukemarm
+	2 Forebrothers Signis & Gron
+	2 Garmond and Zaza
+	2 Godseeker
+	2 Grindle, Sneaky Snitchbug
+	2 Groal the Great
+	1 The Hollow Knight
+	1 Hornet the Hunter
+	2 Lace, Woven by Silk
+	2 The Last Judge
+	1 The Little Knight
+	2 Mask Maker
+	2 Deceitful Nosk
+	2 Nuu, Knowledge Eater
+	2 Nyleth, Heart of the Wood
+	2 Ogrim, the Dung Defender
+	2 Phantom, Discarded by Silk
+	2 Skarrsinger Karmelita
+	2 The Soul Master
+	1 Steel Soul
+	2 Troupe Master Grimm
+	2 Grand Mother Silk
+	1 The Everbloom
+	2 Twelfth Architect
+	1 Palestag
+	1 Lost Lace
+	2 Whispers of Delirium
+	2 The Wyrm's Rebirth
+	2 Beastling Call
+	1 The Binding of Silk
+	2 High Halls Maestro
+	2 Joni's Blessing
+	1 Elegy of the Deep
+	1 Fayforn, Downy Ancient
+	2 The Soul Master's Descent
+	2 Watcher at the Edge
+	2 Hallownest Dreams
+	2 Shade Reclamation
+	2 Dreaming of Greenpath
+	2 Grubberfly's Elegy
+	2 Oro, Mato, and Sheo
+	2 The Red Memory
+	2 The Shamans of Pharloom
+	2 Threefold Melody
+	2 The Traitor Lord
+	2 The Armor of Hegemol
+	2 Rosary Cannon
+	2 The Cradle, Pharloom's Pinnacle
+	2 Wyrm's Insight
+	2 Cogwork Mockery
+	2 Watcher Knight
+	2 Gleam of Greed
+	1 Radical Treatment
+	2 Godtune
+	1 Savage Beastfly
+	2 Hive Knight
+	2 The Hunter of Hallownest
+	2 Quirrel, Disciple of Monomon
+	2 White Defender Ogrim
+	2 Grub Hunt
+	2 The Last Dive
+	2 Tipp & Pill, Couriers
+	2 The Mantis Lords
+	1 Silkshot
+	2 Alchemist Zylotol
+	1 Plasmified Ecology
+	2 Relic Seeker Scrounge
+	1 Pin Master Plinny
+	2 Salubra, Charm Lover
+	1 Conquering the Colloseum
+[uncommon(3)]
+	4 Wish: Silver Bells
+	4 Fleamaster Mooshka
+	4 Grey Prince Zote
+	4 Honorable Markoth
+	4 Huge Flea
+	4 Pinstress
+	4 Surgeon of the White Ward
+	4 Sylphsong
+	4 Zote the Mighty
+	4 All-Knowing Gorb
+	4 Soul Warrior
+	4 Spell Twister
+	4 Arcane Egg
+	4 Crawfather, Judge of Greymoor
+	4 Dream No More
+	4 Guilt-Ridden No Eyes
+	4 Crystallised Husk
+	4 Forge Daughter
+	4 Galvanizing Voltvyrm
+	4 Lantern-Born Wisp
+	4 Menderbug
+	4 Tarmite
+	4 Treacherous Xero
+	4 Clawline
+	4 Elder Baldur
+	4 Flukemon
+	4 Indomitable Galien
+	4 Lumble the Lucky
+	4 Moss Knight
+	4 Needolin
+	4 Rhinogrund
+	4 Skarr Stalker
+	4 Broken Vessel
+	4 Covetous Pilgrim
+	4 Fungified Husk
+	4 Disgraced Chef Lugoli
+	4 Mark of Pride
+	4 Mister Mushroom
+	4 Nailsmith's Skill
+	4 Shakra, Warrior Cartographer
+	4 Silk Bind
+	4 Sister Splinter
+	4 Soul Focus
+	4 Uumuu
+	4 Widow, Scourge of Bellhart
+	4 Glowing Womb
+	4 Moorwing
+	4 Weaversong
+	4 Wish: Advanced Alchemy
+	4 Wish: Ecstasy of the End
+	4 Wish: Pinmaster's Oil
+	4 Wish: Silk and Soul
+	4 Wish: Volatile Flintbeetles
+	4 Cogwork Dancer
+	4 The Hivesteel Needle
+	4 Rite of the Father
+	4 Burning Bug
+	4 Crustcrawler
+	4 Steelspine Kai
+	4 March of Shell and Claw
+	4 Servitor Boran
+	4 Plasmidas
+	4 Void Mass
+	4 Gargant Gloom
+	4 Verdanir
+	4 Vesselbirthing
+	4 Into the Trash Pit
+	4 Deflect Intrusion
+	4 Moss Druid
+	4 Cage in Runes
+	4 Faydown Leap
+	4 Grand Reed
+	4 Pale Nails
+	4 Thread Storm
+	4 Snared Silk
+	4 Farsight
+	4 Husk Guard
+	4 Sharp Shadow
+	4 Swamp Squit
+	4 Wafting Wingmould
+	4 Whispering Vaultkeeper
+	4 Fractured Mask
+	4 Concealed Gahlia
+	4 Expert Craftsbugship
+	4 The Fall of Hallownest
+	4 Flintstone Flyer
+	4 Ordaining the Vessel
+	4 Quirrel's Journey
+	4 Shellwood Gnat
+	4 Stalking Grimmkin
+	4 Tallcraw Juror
+	4 Unravelled Choirmaster
+	4 Architect's Crest
+	4 Hunter's Crest
+	4 Reaper's Crest
+	4 Shaman's Crest
+	4 Wanderer's Crest
+	4 Pale Oil
+	4 Blasted Steps
+	4 Crystal Peak
+	4 Far Fields
+	4 Fungal Wastes
+	4 Bardoon, Old Caterpillar
+	4 Commit to Memorium
+	4 Silkspun Knowledge
+	4 Howling Wraiths
+	4 Karak Gor
+	4 Crystal Heart
+	4 Shade Soul
+	4 Claw Mirror Deflection
+	4 Tool Mastery
+	4 Sharpdart
+	4 Relic Sale
+	4 Transmogrified Plasmid
+	4 Lacquer Delivery
+	4 Whispering Roots
+	4 Soul Totem
+	4 Teacher's Archives
+	4 Skynx
+	4 Swarming Vaultborn
+	4 Zango, Lost to Lifeblood
+	4 Zi, Seeker of Steel
+[common(7)]
+	8 Folly of the Soul Sanctum
+	8 The Mists of Pharloom
+	8 Skull Scuttler
+	8 Unravel the Seal
+	8 Wish: The Lost Fleas
+	8 Become a Dreamer
+	8 Bisected Flukemon
+	8 Lifeblood Cocoon
+	8 Aspid Hunter
+	8 Aspid Mother
+	8 Back to the Bench
+	8 Gromling
+	8 Pharlid
+	8 Shaman Stone
+	8 Snitchfly
+	8 Void Tendrils
+	8 Wandering Husk
+	8 Wish: Rite of Rebirth
+	8 Belfly
+	8 Charged Lumafly
+	8 Flea Brew
+	8 Fragile Greed
+	8 Swift Step
+	8 Wish: The Terrible Tyrant
+	8 Barnak
+	8 Durandoo
+	8 Goam
+	8 Moss Charger
+	8 Needle Strike
+	8 Skarr Scout
+	8 Volatile Mosskin
+	8 Wish: Berry Picking
+	8 Mantis Warrior
+	8 Clawmaiden
+	8 Cogwork Choirbug
+	8 Construct of the Chorus
+	8 King's Idol
+	8 Magnetite Dice
+	8 Threefold Pin
+	8 Wayward Compass
+	8 Squatcraw
+	8 Vengeful Stiltkin
+	8 Phacia
+	8 Servitor Ignim
+	8 Cartographer's Trail
+	8 Runed Reflection
+	8 Oust from Dream
+	8 Botanical Plaza
+	8 Racers' Ring
+	8 Tramway Station
+	8 Waterfront District
+	8 Skybridge Towers
+	8 Reflexive Parry
+	8 Dregwheel
+	8 Pilgrim Hiker
+	8 Radiant Infection
+	8 Warding Bell
+	8 Wreath of Purity
+	8 Crustcrag
+	8 Plasmium Phial
+	8 Pond Skipper
+	8 Muckmaggot Infestation
+	8 Silk Snipper
+	8 Paintmaster's Inspiration
+	8 Searing Lavalug
+	8 Skarr Retribution
+	8 Sting Shards
+	8 Fragile Strength
+	8 Forgotten Crossroads
+	8 Wish: My Missing Courier
+	8 Stuck in the Slab
+	8 Volt Twister
+	8 Blistering Explorations
+	8 Explosive Stagecraft
+	8 Flintslate
+	8 Mantis Claw
+	8 Throwing Ring
+	8 Pollip Pouch
+	8 Faded Memory Crystal
+[foil(1)]
+	12 Folly of the Soul Sanctum
+	6 Wish: Silver Bells
+	6 Fleamaster Mooshka
+	6 Grey Prince Zote
+	2 Haunted Threads
+	6 Honorable Markoth
+	6 Huge Flea
+	2 Kingsoul
+	12 The Mists of Pharloom
+	6 Pinstress
+	2 The Radiance
+	2 Second Sentinel
+	2 Shrine Guardian Seth
+	12 Skull Scuttler
+	6 Surgeon of the White Ward
+	6 Sylphsong
+	1 The Trials of Godhome
+	12 Unravel the Seal
+	2 The White Lady
+	12 Wish: The Lost Fleas
+	6 Zote the Mighty
+	6 All-Knowing Gorb
+	12 Become a Dreamer
+	12 Bisected Flukemon
+	12 Lifeblood Cocoon
+	2 Passing of the Age
+	6 Soul Warrior
+	6 Spell Twister
+	6 Arcane Egg
+	12 Aspid Hunter
+	12 Aspid Mother
+	12 Back to the Bench
+	2 The Collector
+	6 Crawfather, Judge of Greymoor
+	6 Dream No More
+	2 The First Sinner
+	2 Focus the Void
+	12 Gromling
+	6 Guilt-Ridden No Eyes
+	2 The Pale King
+	12 Pharlid
+	12 Shaman Stone
+	12 Snitchfly
+	2 Traverse the Path
+	12 Void Tendrils
+	1 Void Heart
+	12 Wandering Husk
+	12 Wish: Rite of Rebirth
+	12 Belfly
+	2 Brooding Mawlek
+	12 Charged Lumafly
+	6 Crystallised Husk
+	2 Father of the Flame
+	12 Flea Brew
+	6 Forge Daughter
+	12 Fragile Greed
+	6 Galvanizing Voltvyrm
+	2 Gurr the Outcast
+	6 Lantern-Born Wisp
+	2 The Last Stag
+	6 Menderbug
+	2 Sly, Dirtmouth Shopkeep
+	12 Swift Step
+	6 Tarmite
+	6 Treacherous Xero
+	2 Trobbio, Master of the Stage
+	12 Wish: The Terrible Tyrant
+	12 Barnak
+	2 Bitter Evolution
+	6 Clawline
+	2 Cornifer, Intrepid Mapmaker
+	12 Durandoo
+	6 Elder Baldur
+	6 Flukemon
+	12 Goam
+	2 The Green Prince
+	6 Indomitable Galien
+	6 Lumble the Lucky
+	12 Moss Charger
+	6 Moss Knight
+	12 Needle Strike
+	6 Needolin
+	6 Rhinogrund
+	12 Skarr Scout
+	6 Skarr Stalker
+	2 Unn, Dreamer of Green
+	12 Volatile Mosskin
+	12 Wish: Berry Picking
+	1 Wish: Hero's Call
+	2 Bell-Eater
+	6 Broken Vessel
+	6 Covetous Pilgrim
+	2 Crust King Khann
+	2 Flukemarm
+	2 Forebrothers Signis & Gron
+	6 Fungified Husk
+	2 Garmond and Zaza
+	2 Godseeker
+	2 Grindle, Sneaky Snitchbug
+	2 Groal the Great
+	1 The Hollow Knight
+	1 Hornet the Hunter
+	2 Lace, Woven by Silk
+	2 The Last Judge
+	1 The Little Knight
+	6 Disgraced Chef Lugoli
+	12 Mantis Warrior
+	6 Mark of Pride
+	2 Mask Maker
+	6 Mister Mushroom
+	2 Deceitful Nosk
+	2 Nuu, Knowledge Eater
+	2 Nyleth, Heart of the Wood
+	2 Ogrim, the Dung Defender
+	2 Phantom, Discarded by Silk
+	6 Nailsmith's Skill
+	6 Shakra, Warrior Cartographer
+	6 Silk Bind
+	6 Sister Splinter
+	2 Skarrsinger Karmelita
+	6 Soul Focus
+	2 The Soul Master
+	1 Steel Soul
+	2 Troupe Master Grimm
+	6 Uumuu
+	6 Widow, Scourge of Bellhart
+	6 Glowing Womb
+	2 Grand Mother Silk
+	6 Moorwing
+	6 Weaversong
+	6 Wish: Advanced Alchemy
+	6 Wish: Ecstasy of the End
+	6 Wish: Pinmaster's Oil
+	6 Wish: Silk and Soul
+	6 Wish: Volatile Flintbeetles
+	12 Clawmaiden
+	12 Cogwork Choirbug
+	6 Cogwork Dancer
+	12 Construct of the Chorus
+	1 The Everbloom
+	6 The Hivesteel Needle
+	12 King's Idol
+	12 Magnetite Dice
+	12 Threefold Pin
+	2 Twelfth Architect
+	12 Wayward Compass
+	6 Rite of the Father
+	6 Burning Bug
+	12 Squatcraw
+	12 Vengeful Stiltkin
+	12 Phacia
+	6 Crustcrawler
+	6 Steelspine Kai
+	6 March of Shell and Claw
+	12 Servitor Ignim
+	6 Servitor Boran
+	6 Plasmidas
+	6 Void Mass
+	6 Gargant Gloom
+	1 Palestag
+	6 Verdanir
+	1 Lost Lace
+	6 Vesselbirthing
+	6 Into the Trash Pit
+	12 Cartographer's Trail
+	2 Whispers of Delirium
+	12 Runed Reflection
+	6 Deflect Intrusion
+	12 Oust from Dream
+	2 The Wyrm's Rebirth
+	6 Moss Druid
+	12 Botanical Plaza
+	12 Racers' Ring
+	12 Tramway Station
+	12 Waterfront District
+	12 Skybridge Towers
+	6 Cage in Runes
+	12 Reflexive Parry
+	2 Beastling Call
+	1 The Binding of Silk
+	12 Dregwheel
+	6 Faydown Leap
+	6 Grand Reed
+	2 High Halls Maestro
+	6 Pale Nails
+	12 Pilgrim Hiker
+	12 Radiant Infection
+	6 Thread Storm
+	12 Warding Bell
+	12 Wreath of Purity
+	12 Crustcrag
+	6 Snared Silk
+	6 Farsight
+	2 Joni's Blessing
+	1 Elegy of the Deep
+	12 Plasmium Phial
+	12 Pond Skipper
+	1 Fayforn, Downy Ancient
+	2 The Soul Master's Descent
+	2 Watcher at the Edge
+	2 Hallownest Dreams
+	6 Husk Guard
+	12 Muckmaggot Infestation
+	6 Sharp Shadow
+	12 Silk Snipper
+	2 Shade Reclamation
+	6 Swamp Squit
+	6 Wafting Wingmould
+	6 Whispering Vaultkeeper
+	12 Paintmaster's Inspiration
+	12 Searing Lavalug
+	12 Skarr Retribution
+	12 Sting Shards
+	2 Dreaming of Greenpath
+	6 Fractured Mask
+	12 Fragile Strength
+	6 Concealed Gahlia
+	6 Expert Craftsbugship
+	6 The Fall of Hallownest
+	6 Flintstone Flyer
+	2 Grubberfly's Elegy
+	6 Ordaining the Vessel
+	2 Oro, Mato, and Sheo
+	6 Quirrel's Journey
+	2 The Red Memory
+	2 The Shamans of Pharloom
+	6 Shellwood Gnat
+	6 Stalking Grimmkin
+	6 Tallcraw Juror
+	2 Threefold Melody
+	2 The Traitor Lord
+	6 Unravelled Choirmaster
+	6 Architect's Crest
+	6 Hunter's Crest
+	6 Reaper's Crest
+	6 Shaman's Crest
+	6 Wanderer's Crest
+	2 The Armor of Hegemol
+	6 Pale Oil
+	2 Rosary Cannon
+	6 Blasted Steps
+	2 The Cradle, Pharloom's Pinnacle
+	6 Crystal Peak
+	6 Far Fields
+	12 Forgotten Crossroads
+	6 Fungal Wastes
+	6 Bardoon, Old Caterpillar
+	6 Commit to Memorium
+	6 Silkspun Knowledge
+	12 Wish: My Missing Courier
+	2 Wyrm's Insight
+	12 Stuck in the Slab
+	2 Cogwork Mockery
+	6 Howling Wraiths
+	6 Karak Gor
+	2 Watcher Knight
+	12 Volt Twister
+	6 Crystal Heart
+	6 Shade Soul
+	12 Blistering Explorations
+	2 Gleam of Greed
+	1 Radical Treatment
+	2 Godtune
+	12 Explosive Stagecraft
+	6 Claw Mirror Deflection
+	6 Tool Mastery
+	6 Sharpdart
+	6 Relic Sale
+	1 Savage Beastfly
+	2 Hive Knight
+	2 The Hunter of Hallownest
+	2 Quirrel, Disciple of Monomon
+	2 White Defender Ogrim
+	6 Transmogrified Plasmid
+	6 Lacquer Delivery
+	2 Grub Hunt
+	6 Whispering Roots
+	6 Soul Totem
+	2 The Last Dive
+	2 Tipp & Pill, Couriers
+	2 The Mantis Lords
+	1 Silkshot
+	12 Flintslate
+	12 Mantis Claw
+	12 Throwing Ring
+	12 Pollip Pouch
+	12 Faded Memory Crystal
+	6 Teacher's Archives
+	6 Skynx
+	2 Alchemist Zylotol
+	1 Plasmified Ecology
+	2 Relic Seeker Scrounge
+	6 Swarming Vaultborn
+	6 Zango, Lost to Lifeblood
+	1 Pin Master Plinny
+	2 Salubra, Charm Lover
+	1 Conquering the Colloseum
+	6 Zi, Seeker of Steel
+[wildcard(1)]
+	6 Folly of the Soul Sanctum
+	15 Wish: Silver Bells
+	15 Fleamaster Mooshka
+	15 Grey Prince Zote
+	7 Haunted Threads
+	15 Honorable Markoth
+	15 Huge Flea
+	7 Kingsoul
+	6 The Mists of Pharloom
+	15 Pinstress
+	7 The Radiance
+	7 Second Sentinel
+	7 Shrine Guardian Seth
+	6 Skull Scuttler
+	15 Surgeon of the White Ward
+	15 Sylphsong
+	4 The Trials of Godhome
+	6 Unravel the Seal
+	7 The White Lady
+	6 Wish: The Lost Fleas
+	15 Zote the Mighty
+	15 All-Knowing Gorb
+	6 Become a Dreamer
+	6 Bisected Flukemon
+	6 Lifeblood Cocoon
+	7 Passing of the Age
+	15 Soul Warrior
+	15 Spell Twister
+	15 Arcane Egg
+	6 Aspid Hunter
+	6 Aspid Mother
+	6 Back to the Bench
+	7 The Collector
+	15 Crawfather, Judge of Greymoor
+	15 Dream No More
+	7 The First Sinner
+	7 Focus the Void
+	6 Gromling
+	15 Guilt-Ridden No Eyes
+	7 The Pale King
+	6 Pharlid
+	6 Shaman Stone
+	6 Snitchfly
+	7 Traverse the Path
+	6 Void Tendrils
+	4 Void Heart
+	6 Wandering Husk
+	6 Wish: Rite of Rebirth
+	6 Belfly
+	7 Brooding Mawlek
+	6 Charged Lumafly
+	15 Crystallised Husk
+	7 Father of the Flame
+	6 Flea Brew
+	15 Forge Daughter
+	6 Fragile Greed
+	15 Galvanizing Voltvyrm
+	7 Gurr the Outcast
+	15 Lantern-Born Wisp
+	7 The Last Stag
+	15 Menderbug
+	7 Sly, Dirtmouth Shopkeep
+	6 Swift Step
+	15 Tarmite
+	15 Treacherous Xero
+	7 Trobbio, Master of the Stage
+	6 Wish: The Terrible Tyrant
+	6 Barnak
+	7 Bitter Evolution
+	15 Clawline
+	7 Cornifer, Intrepid Mapmaker
+	6 Durandoo
+	15 Elder Baldur
+	15 Flukemon
+	6 Goam
+	7 The Green Prince
+	15 Indomitable Galien
+	15 Lumble the Lucky
+	6 Moss Charger
+	15 Moss Knight
+	6 Needle Strike
+	15 Needolin
+	15 Rhinogrund
+	6 Skarr Scout
+	15 Skarr Stalker
+	7 Unn, Dreamer of Green
+	6 Volatile Mosskin
+	6 Wish: Berry Picking
+	4 Wish: Hero's Call
+	7 Bell-Eater
+	15 Broken Vessel
+	15 Covetous Pilgrim
+	7 Crust King Khann
+	7 Flukemarm
+	7 Forebrothers Signis & Gron
+	15 Fungified Husk
+	7 Garmond and Zaza
+	7 Godseeker
+	7 Grindle, Sneaky Snitchbug
+	7 Groal the Great
+	4 The Hollow Knight
+	4 Hornet the Hunter
+	7 Lace, Woven by Silk
+	7 The Last Judge
+	4 The Little Knight
+	15 Disgraced Chef Lugoli
+	6 Mantis Warrior
+	15 Mark of Pride
+	7 Mask Maker
+	15 Mister Mushroom
+	7 Deceitful Nosk
+	7 Nuu, Knowledge Eater
+	7 Nyleth, Heart of the Wood
+	7 Ogrim, the Dung Defender
+	7 Phantom, Discarded by Silk
+	15 Nailsmith's Skill
+	15 Shakra, Warrior Cartographer
+	15 Silk Bind
+	15 Sister Splinter
+	7 Skarrsinger Karmelita
+	15 Soul Focus
+	7 The Soul Master
+	4 Steel Soul
+	7 Troupe Master Grimm
+	15 Uumuu
+	15 Widow, Scourge of Bellhart
+	15 Glowing Womb
+	7 Grand Mother Silk
+	15 Moorwing
+	15 Weaversong
+	15 Wish: Advanced Alchemy
+	15 Wish: Ecstasy of the End
+	15 Wish: Pinmaster's Oil
+	15 Wish: Silk and Soul
+	15 Wish: Volatile Flintbeetles
+	6 Clawmaiden
+	6 Cogwork Choirbug
+	15 Cogwork Dancer
+	6 Construct of the Chorus
+	4 The Everbloom
+	15 The Hivesteel Needle
+	6 King's Idol
+	6 Magnetite Dice
+	6 Threefold Pin
+	7 Twelfth Architect
+	6 Wayward Compass
+	15 Rite of the Father
+	15 Burning Bug
+	6 Squatcraw
+	6 Vengeful Stiltkin
+	6 Phacia
+	15 Crustcrawler
+	15 Steelspine Kai
+	15 March of Shell and Claw
+	6 Servitor Ignim
+	15 Servitor Boran
+	15 Plasmidas
+	15 Void Mass
+	15 Gargant Gloom
+	4 Palestag
+	15 Verdanir
+	4 Lost Lace
+	15 Vesselbirthing
+	15 Into the Trash Pit
+	6 Cartographer's Trail
+	7 Whispers of Delirium
+	6 Runed Reflection
+	15 Deflect Intrusion
+	6 Oust from Dream
+	7 The Wyrm's Rebirth
+	15 Moss Druid
+	6 Botanical Plaza
+	6 Racers' Ring
+	6 Tramway Station
+	6 Waterfront District
+	6 Skybridge Towers
+	15 Cage in Runes
+	6 Reflexive Parry
+	7 Beastling Call
+	4 The Binding of Silk
+	6 Dregwheel
+	15 Faydown Leap
+	15 Grand Reed
+	7 High Halls Maestro
+	15 Pale Nails
+	6 Pilgrim Hiker
+	6 Radiant Infection
+	15 Thread Storm
+	6 Warding Bell
+	6 Wreath of Purity
+	6 Crustcrag
+	15 Snared Silk
+	15 Farsight
+	7 Joni's Blessing
+	4 Elegy of the Deep
+	6 Plasmium Phial
+	6 Pond Skipper
+	4 Fayforn, Downy Ancient
+	7 The Soul Master's Descent
+	7 Watcher at the Edge
+	7 Hallownest Dreams
+	15 Husk Guard
+	6 Muckmaggot Infestation
+	15 Sharp Shadow
+	6 Silk Snipper
+	7 Shade Reclamation
+	15 Swamp Squit
+	15 Wafting Wingmould
+	15 Whispering Vaultkeeper
+	6 Paintmaster's Inspiration
+	6 Searing Lavalug
+	6 Skarr Retribution
+	6 Sting Shards
+	7 Dreaming of Greenpath
+	15 Fractured Mask
+	6 Fragile Strength
+	15 Concealed Gahlia
+	15 Expert Craftsbugship
+	15 The Fall of Hallownest
+	15 Flintstone Flyer
+	7 Grubberfly's Elegy
+	15 Ordaining the Vessel
+	7 Oro, Mato, and Sheo
+	15 Quirrel's Journey
+	7 The Red Memory
+	7 The Shamans of Pharloom
+	15 Shellwood Gnat
+	15 Stalking Grimmkin
+	15 Tallcraw Juror
+	7 Threefold Melody
+	7 The Traitor Lord
+	15 Unravelled Choirmaster
+	15 Architect's Crest
+	15 Hunter's Crest
+	15 Reaper's Crest
+	15 Shaman's Crest
+	15 Wanderer's Crest
+	7 The Armor of Hegemol
+	15 Pale Oil
+	7 Rosary Cannon
+	15 Blasted Steps
+	7 The Cradle, Pharloom's Pinnacle
+	15 Crystal Peak
+	15 Far Fields
+	6 Forgotten Crossroads
+	15 Fungal Wastes
+	15 Bardoon, Old Caterpillar
+	15 Commit to Memorium
+	15 Silkspun Knowledge
+	6 Wish: My Missing Courier
+	7 Wyrm's Insight
+	6 Stuck in the Slab
+	7 Cogwork Mockery
+	15 Howling Wraiths
+	15 Karak Gor
+	7 Watcher Knight
+	6 Volt Twister
+	15 Crystal Heart
+	15 Shade Soul
+	6 Blistering Explorations
+	7 Gleam of Greed
+	4 Radical Treatment
+	7 Godtune
+	6 Explosive Stagecraft
+	15 Claw Mirror Deflection
+	15 Tool Mastery
+	15 Sharpdart
+	15 Relic Sale
+	4 Savage Beastfly
+	7 Hive Knight
+	7 The Hunter of Hallownest
+	7 Quirrel, Disciple of Monomon
+	7 White Defender Ogrim
+	15 Transmogrified Plasmid
+	15 Lacquer Delivery
+	7 Grub Hunt
+	15 Whispering Roots
+	15 Soul Totem
+	7 The Last Dive
+	7 Tipp & Pill, Couriers
+	7 The Mantis Lords
+	4 Silkshot
+	6 Flintslate
+	6 Mantis Claw
+	6 Throwing Ring
+	6 Pollip Pouch
+	6 Faded Memory Crystal
+	15 Teacher's Archives
+	15 Skynx
+	7 Alchemist Zylotol
+	4 Plasmified Ecology
+	7 Relic Seeker Scrounge
+	15 Swarming Vaultborn
+	15 Zango, Lost to Lifeblood
+	4 Pin Master Plinny
+	7 Salubra, Charm Lover
+	4 Conquering the Colloseum
+	15 Zi, Seeker of Steel
